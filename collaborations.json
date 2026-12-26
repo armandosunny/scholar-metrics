@@ -1,0 +1,1526 @@
+{
+  "source": "OpenAlex",
+  "author_id": "A5013769149",
+  "updated": "2026-12-26",
+  "publications_analyzed": 72,
+  "institutions_count": 55,
+  "countries_count": 9,
+  "international_countries_count": 8,
+  "institutions_without_location": 0,
+  "home": {
+    "id": "I179647637",
+    "name": "Universidad Autónoma del Estado de México",
+    "city": "Toluca",
+    "country": "Mexico",
+    "country_code": "MX",
+    "latitude": 19.28786,
+    "longitude": -99.65324
+  },
+  "institutions": [
+    {
+      "id": "I8961855",
+      "name": "Universidad Nacional Autónoma de México",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "http://www.unam.mx",
+      "publications_count": 27,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        },
+        {
+          "title": "Biological Activity of Bimetallic Ag/Cu-NPs Produced from the Aqueous Extract of the Fungus Hericium erinaceus: Prospects for Potential Antimicrobial and Antitumor Tools",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/applbiosci5020046"
+        },
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        },
+        {
+          "title": "Myconanotechnology: evaluation of Ag-Cu bimetallic nanoparticles synthesized by Ganoderma aff. australe against pathogens and cancer cells",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10123-026-00793-5"
+        },
+        {
+          "title": "Green Synthesis of Ag/Cu Bimetallic Nanoparticles from Lycoperdon perlatum Polysaccharides: In Vitro Antimicrobial and In Vivo Wound-Healing Activity",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s44174-026-00768-0"
+        },
+        {
+          "title": "Current and Future Potential Distribution of Five Neotropical Slipper Orchids (Phragmipedium sect. Phragmipedium, Orchidaceae)",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/plants0004737325"
+        },
+        {
+          "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
+          "year": 2025,
+          "url": "https://doi.org/10.7717/peerj.19136"
+        },
+        {
+          "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106477"
+        },
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Assessment of the vulnerability of Spiny Lizards in Central Mexico under anthropogenic pressure: integrating habitat suitability, landscape connectivity, fragmentation and protected area coverage",
+          "year": 2025,
+          "url": "https://doi.org/10.3897/natureconservation.59.159660"
+        },
+        {
+          "title": "Predation of Ambystoma altamirani (Caudata, Ambystomatidae) by Thamnophis scaliger (Squamata, Colubridae) and Crotalus triseriatus (Squamata, Viperidae) in Nevado de Toluca Volcano, Central Mexico",
+          "year": 2025,
+          "url": "https://doi.org/10.3897/neotropical.20.e145580"
+        },
+        {
+          "title": "Axantismo en el Sapo de Espuelas Mexicano, Spea multiplicata (Scaphiopodidae)",
+          "year": 2025,
+          "url": "https://doi.org/10.69905/bccr1d65"
+        },
+        {
+          "title": "Assessing functional connectivity and anthropogenic impacts on Ambystoma altamirani populations in Bosque De Agua, Central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1007/s10344-024-01838-8"
+        },
+        {
+          "title": "Direct fire-induced reptile mortality in the Sierra Morelos natural protected area (Mexico)",
+          "year": 2024,
+          "url": "https://doi.org/10.3897/herpetozoa.37.e116376"
+        },
+        {
+          "title": "Modelling the present and future of Phrynosoma orbiculare habitat and wildfire distribution and their environmental niche overlap in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126753"
+        },
+        {
+          "title": "Representativeness, Complementarity, and Degree of Local Extirpation Risk for Thamnophis Species Inside and Outside of Protected Areas of Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.3390/ecologies5040041"
+        },
+        {
+          "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00114-023-01880-7"
+        },
+        {
+          "title": "Forest cover loss in the Nevado de Toluca volcano protected area (Mexico) after the change to a less restrictive category in 2013",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s10531-022-02368-y"
+        },
+        {
+          "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jnc.2022.126235"
+        },
+        {
+          "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+          "year": 2022,
+          "url": "https://doi.org/10.3897/herpetozoa.35.e84297"
+        },
+        {
+          "title": "Impact of climate and land cover changes on the potential distribution of four endemic salamanders in Mexico",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.jnc.2021.126066"
+        },
+        {
+          "title": "Genetic diversity and functional connectivity of a critically endangered salamander",
+          "year": 2021,
+          "url": "https://doi.org/10.1111/btp.13025"
+        },
+        {
+          "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+          "year": 2021,
+          "url": "https://doi.org/10.3897/herpetozoa.34.e54926"
+        },
+        {
+          "title": "Potential distribution and habitat connectivity of Crotalus triseriatus in Central Mexico",
+          "year": 2019,
+          "url": "https://doi.org/10.3897/herpetozoa.32.e36361"
+        },
+        {
+          "title": "Local and landscape drivers of the number of individuals and genetic diversity of a microendemic and critically endangered salamander",
+          "year": 2019,
+          "url": "https://doi.org/10.1007/s10980-019-00871-2"
+        },
+        {
+          "title": "Genetic diversity and demography of the critically endangered Roberts’ false brook salamander (Pseudoeurycea robertsi) in Central Mexico",
+          "year": 2019,
+          "url": "https://doi.org/10.1007/s10709-019-00058-2"
+        },
+        {
+          "title": "Present and future ecological niche modeling of garter snake species from the Trans-Mexican Volcanic Belt",
+          "year": 2018,
+          "url": "https://doi.org/10.7717/peerj.4618"
+        }
+      ]
+    },
+    {
+      "id": "I4210114264",
+      "name": "Universidad Intercultural del Estado de México",
+      "city": "San Felipe del Progreso",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.714405059814453,
+      "longitude": -99.94017028808594,
+      "website": "http://uiem.edu.mx/",
+      "publications_count": 22,
+      "publications": [
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        },
+        {
+          "title": "Myconanotechnology: evaluation of Ag-Cu bimetallic nanoparticles synthesized by Ganoderma aff. australe against pathogens and cancer cells",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10123-026-00793-5"
+        },
+        {
+          "title": "Contrasting Climatic and Land-Use Scenarios Reveal Divergent Futures for the Mexican Narrow-Mouthed Toad, Amphibia, Microhylidae Hypopachus variolosus (Cope, 1866)",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/conservation6020073"
+        },
+        {
+          "title": "Microplásticos contra hongos micorrízicos: una batalla silenciosa bajo nuestros pies",
+          "year": 2026,
+          "url": "https://doi.org/10.28940/vocesdelsuelo.v4i1.2705"
+        },
+        {
+          "title": "From Laboratory Simplicity to Ecological Realism: A Conceptual Framework for Interpreting Microplastic Effects on Seed Germination and Early Plant Development",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/microplastics5040195"
+        },
+        {
+          "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106477"
+        },
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Impact of different agricultural management practices on soil fertility in tomato crops under greenhouse conditions",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106622"
+        },
+        {
+          "title": "Predation of Ambystoma altamirani (Caudata, Ambystomatidae) by Thamnophis scaliger (Squamata, Colubridae) and Crotalus triseriatus (Squamata, Viperidae) in Nevado de Toluca Volcano, Central Mexico",
+          "year": 2025,
+          "url": "https://doi.org/10.3897/neotropical.20.e145580"
+        },
+        {
+          "title": "Amenazas del Axolote de Arroyo: Impacto de las actividades humanas en su hábitat",
+          "year": 2025,
+          "url": "https://doi.org/10.29057/h.v7i2.13834"
+        },
+        {
+          "title": "Niche overlap by invasion of Oncorhynchus mykiss on the habitat of its amphibian prey in central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1007/s10530-024-03304-7"
+        },
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        },
+        {
+          "title": "Assessing functional connectivity and anthropogenic impacts on Ambystoma altamirani populations in Bosque De Agua, Central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1007/s10344-024-01838-8"
+        },
+        {
+          "title": "Negative effects of agricultural open-channel irrigation system on vertebrate populations in central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.7717/peerj.17818"
+        },
+        {
+          "title": "Modelling the present and future distribution of Ambystoma altamirani in the Transmexican Volcanic Belt, Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.3897/natureconservation.56.139402"
+        },
+        {
+          "title": "Modelling the present and future of Phrynosoma orbiculare habitat and wildfire distribution and their environmental niche overlap in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126753"
+        },
+        {
+          "title": "Maximum egg mass size of Ambystoma altamirani (Caudata: Ambystomatidae)",
+          "year": 2024,
+          "url": "https://doi.org/10.11606/issn.2316-9079.v23i1p79-85"
+        },
+        {
+          "title": "FIRST DOCUMENTATION OF LEUCISM IN MEXICAN ENDEMIC MOLE SALAMANDERS: AMBYSTOMA ALTAMIRANI AND AMBYSTOMA LERMAENSE",
+          "year": 2024,
+          "url": "https://doi.org/10.1894/0038-4909-68.3.233"
+        },
+        {
+          "title": "El manejo del hábitat en la conservación de la biodiversidad",
+          "year": 2024,
+          "url": "https://doi.org/10.29057/h.v6i1.11115"
+        },
+        {
+          "title": "FIRST DOCUMENTATION OF LEUCISM IN MEXICAN ENDEMIC MOLE SALAMANDERS: AMBYSTOMA ALTAMIRANI AND AMBYSTOMA LERMAENSE",
+          "year": 2024,
+          "url": "https://doi.org/10.1894/0038-4909-68.3.186"
+        },
+        {
+          "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00114-023-01880-7"
+        },
+        {
+          "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+          "year": 2021,
+          "url": "https://doi.org/10.3897/herpetozoa.34.e54926"
+        }
+      ]
+    },
+    {
+      "id": "I200362191",
+      "name": "Universidad Autónoma Metropolitana",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "http://www.uam.mx/",
+      "publications_count": 17,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        },
+        {
+          "title": "Medicinal Potential and Bioactive Phytochemicals with Pharmacological Relevance of a Mexican Oyamel, Abies religiosa (Kunth) Schltdl. et Cham., Forest: A Review",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/f17030396"
+        },
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        },
+        {
+          "title": "Mapping Risk Zones: niche overlap between Batrachochytrium dendrobatidis and endemic amphibians in Mexico’s Central-Southern Highlands",
+          "year": 2026,
+          "url": "https://doi.org/10.3897/natureconservation.63.163964"
+        },
+        {
+          "title": "Ecophysiological Suitability of Batrachochytrium dendrobatidis in Mexico",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s10393-025-01734-w"
+        },
+        {
+          "title": "Metabolomic and Pharmacological Approaches for Exploring the Potential of Tanacetum parthenium L. Root Culture as a Source of Bioactive Phytochemicals",
+          "year": 2025,
+          "url": "https://doi.org/10.3390/ijms26157209"
+        },
+        {
+          "title": "Axantismo en el Sapo de Espuelas Mexicano, Spea multiplicata (Scaphiopodidae)",
+          "year": 2025,
+          "url": "https://doi.org/10.69905/bccr1d65"
+        },
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        },
+        {
+          "title": "Forest cover loss in the Nevado de Toluca volcano protected area (Mexico) after the change to a less restrictive category in 2013",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s10531-022-02368-y"
+        },
+        {
+          "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jnc.2022.126235"
+        },
+        {
+          "title": "Impact of climate and land cover changes on the potential distribution of four endemic salamanders in Mexico",
+          "year": 2021,
+          "url": "https://doi.org/10.1016/j.jnc.2021.126066"
+        },
+        {
+          "title": "Genetic diversity and functional connectivity of a critically endangered salamander",
+          "year": 2021,
+          "url": "https://doi.org/10.1111/btp.13025"
+        },
+        {
+          "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+          "year": 2021,
+          "url": "https://doi.org/10.3897/herpetozoa.34.e54926"
+        },
+        {
+          "title": "Genetic variability and structure of an isolated population of Ambystoma altamirani, a mole salamander that lives in the mountains of one of the largest urban areas in the world",
+          "year": 2017,
+          "url": "https://doi.org/10.1007/s12041-017-0823-6"
+        },
+        {
+          "title": "Genetic structure and diversity in an isolated population of an endemic mole salamander (Ambystoma rivulare Taylor, 1940) of central Mexico",
+          "year": 2016,
+          "url": "https://doi.org/10.1007/s10709-016-9935-9"
+        },
+        {
+          "title": "Genetic variability and structure of jaguar (Panthera onca) in Mexican zoos",
+          "year": 2016,
+          "url": "https://doi.org/10.1007/s10709-015-9878-6"
+        },
+        {
+          "title": "Genetic diversity and genetic structure of an endemic Mexican Dusky Rattlesnake (Crotalus triseriatus) in a highly modified agricultural landscape: implications for conservation",
+          "year": 2015,
+          "url": "https://doi.org/10.1007/s10709-015-9868-8"
+        }
+      ]
+    },
+    {
+      "id": "I4210090124",
+      "name": "Tecnológico Nacional de México",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.tecnm.mx",
+      "publications_count": 9,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        },
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        },
+        {
+          "title": "From Laboratory Simplicity to Ecological Realism: A Conceptual Framework for Interpreting Microplastic Effects on Seed Germination and Early Plant Development",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/microplastics5040195"
+        },
+        {
+          "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106477"
+        },
+        {
+          "title": "Thermal ecology of the Mexican Garter Snake (Thamnophis eques): temporal and spatial variations",
+          "year": 2025,
+          "url": "https://doi.org/10.7717/peerj.18641"
+        },
+        {
+          "title": "Impact of different agricultural management practices on soil fertility in tomato crops under greenhouse conditions",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106622"
+        },
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        },
+        {
+          "title": "Representativeness, Complementarity, and Degree of Local Extirpation Risk for Thamnophis Species Inside and Outside of Protected Areas of Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.3390/ecologies5040041"
+        },
+        {
+          "title": "Parasite Fauna of the Blackbelly Garter Snake (Thamnophis melanogaster) in Central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.3390/d17010011"
+        }
+      ]
+    },
+    {
+      "id": "I4405255209",
+      "name": "Instituto de Geografía",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.geografia.unam.mx/geoigg/",
+      "publications_count": 5,
+      "publications": [
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        },
+        {
+          "title": "Direct fire-induced reptile mortality in the Sierra Morelos natural protected area (Mexico)",
+          "year": 2024,
+          "url": "https://doi.org/10.3897/herpetozoa.37.e116376"
+        },
+        {
+          "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00114-023-01880-7"
+        },
+        {
+          "title": "Forest cover loss in the Nevado de Toluca volcano protected area (Mexico) after the change to a less restrictive category in 2013",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s10531-022-02368-y"
+        },
+        {
+          "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jnc.2022.126235"
+        }
+      ]
+    },
+    {
+      "id": "I4210165284",
+      "name": "El Colegio de la Frontera Sur",
+      "city": "Campeche",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.84073,
+      "longitude": -90.51676,
+      "website": "http://www.ecosur.mx/",
+      "publications_count": 4,
+      "publications": [
+        {
+          "title": "Climate-driven erosion of richness and evolutionary diversity and conservation shortfall in a salamander hotspot",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10531-026-03346-4"
+        },
+        {
+          "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
+          "year": 2025,
+          "url": "https://doi.org/10.7717/peerj.19136"
+        },
+        {
+          "title": "New montane records for the Vulnerable Long-nosed Bromeliad Salamander, Dendrotriton megarhinus (Rabb, 1960) (Caudata, Plethodontidae), from Cerro La Bola, Chiapas, México",
+          "year": 2024,
+          "url": "https://doi.org/10.15560/20.3.771"
+        },
+        {
+          "title": "Potential Distribution and Connectivity for Two Plethodontid Salamanders: Conservation Areas and Landscape Corridors for Two Endemic Species of México and Guatemala",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s00267-022-01700-0"
+        }
+      ]
+    },
+    {
+      "id": "I193181351",
+      "name": "Universidad de Guadalajara",
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 20.66682,
+      "longitude": -103.39182,
+      "website": "https://www.udg.mx",
+      "publications_count": 4,
+      "publications": [
+        {
+          "title": "Anticipating Pest Expansion Under Climate Change: Ecological Risks of Scyphophorus acupunctatus to Agave Species in Mexico",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s00267-026-02480-7"
+        },
+        {
+          "title": "Biological Activity of Bimetallic Ag/Cu-NPs Produced from the Aqueous Extract of the Fungus Hericium erinaceus: Prospects for Potential Antimicrobial and Antitumor Tools",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/applbiosci5020046"
+        },
+        {
+          "title": "Myconanotechnology: evaluation of Ag-Cu bimetallic nanoparticles synthesized by Ganoderma aff. australe against pathogens and cancer cells",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10123-026-00793-5"
+        },
+        {
+          "title": "Green Synthesis of Ag/Cu Bimetallic Nanoparticles from Lycoperdon perlatum Polysaccharides: In Vitro Antimicrobial and In Vivo Wound-Healing Activity",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s44174-026-00768-0"
+        }
+      ]
+    },
+    {
+      "id": "I4210125856",
+      "name": "Universidad Politécnica de Puebla",
+      "city": "Puebla City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.03792953491211,
+      "longitude": -98.20346069335938,
+      "website": "https://www.uppuebla.edu.mx",
+      "publications_count": 4,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        },
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        },
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        },
+        {
+          "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00114-023-01880-7"
+        }
+      ]
+    },
+    {
+      "id": "I4210105143",
+      "name": "Universidad de Ciencias y Artes de Chiapas",
+      "city": "Tuxtla Gutiérrez",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 16.75160789489746,
+      "longitude": -93.09957885742188,
+      "website": "https://www.unicach.mx/",
+      "publications_count": 3,
+      "publications": [
+        {
+          "title": "Climate-driven erosion of richness and evolutionary diversity and conservation shortfall in a salamander hotspot",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10531-026-03346-4"
+        },
+        {
+          "title": "New montane records for the Vulnerable Long-nosed Bromeliad Salamander, Dendrotriton megarhinus (Rabb, 1960) (Caudata, Plethodontidae), from Cerro La Bola, Chiapas, México",
+          "year": 2024,
+          "url": "https://doi.org/10.15560/20.3.771"
+        },
+        {
+          "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+          "year": 2022,
+          "url": "https://doi.org/10.3897/herpetozoa.35.e84297"
+        }
+      ]
+    },
+    {
+      "id": "I4405252903",
+      "name": "Instituto de Geología",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.geologia.unam.mx",
+      "publications_count": 3,
+      "publications": [
+        {
+          "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106477"
+        },
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+          "year": 2023,
+          "url": "https://doi.org/10.1007/s00114-023-01880-7"
+        }
+      ]
+    },
+    {
+      "id": "I59361560",
+      "name": "Instituto Politécnico Nacional",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.ipn.mx/",
+      "publications_count": 3,
+      "publications": [
+        {
+          "title": "Medicinal Potential and Bioactive Phytochemicals with Pharmacological Relevance of a Mexican Oyamel, Abies religiosa (Kunth) Schltdl. et Cham., Forest: A Review",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/f17030396"
+        },
+        {
+          "title": "Impact of different agricultural management practices on soil fertility in tomato crops under greenhouse conditions",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106622"
+        },
+        {
+          "title": "Metabolomic and Pharmacological Approaches for Exploring the Potential of Tanacetum parthenium L. Root Culture as a Source of Bioactive Phytochemicals",
+          "year": 2025,
+          "url": "https://doi.org/10.3390/ijms26157209"
+        }
+      ]
+    },
+    {
+      "id": "I884181516",
+      "name": "Universidad Autónoma del Estado de Morelos",
+      "city": "Cuernavaca",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 18.92609977722168,
+      "longitude": -99.23075103759766,
+      "website": "https://www.uaem.mx",
+      "publications_count": 3,
+      "publications": [
+        {
+          "title": "Biological Activity of Bimetallic Ag/Cu-NPs Produced from the Aqueous Extract of the Fungus Hericium erinaceus: Prospects for Potential Antimicrobial and Antitumor Tools",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/applbiosci5020046"
+        },
+        {
+          "title": "Myconanotechnology: evaluation of Ag-Cu bimetallic nanoparticles synthesized by Ganoderma aff. australe against pathogens and cancer cells",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10123-026-00793-5"
+        },
+        {
+          "title": "Green Synthesis of Ag/Cu Bimetallic Nanoparticles from Lycoperdon perlatum Polysaccharides: In Vitro Antimicrobial and In Vivo Wound-Healing Activity",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s44174-026-00768-0"
+        }
+      ]
+    },
+    {
+      "id": "I95457486",
+      "name": "University of California, Berkeley",
+      "city": "Berkeley",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 37.87159,
+      "longitude": -122.27275,
+      "website": "https://www.berkeley.edu",
+      "publications_count": 3,
+      "publications": [
+        {
+          "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+          "year": 2022,
+          "url": "https://doi.org/10.3897/herpetozoa.35.e84297"
+        },
+        {
+          "title": "Genetic diversity and functional connectivity of a critically endangered salamander",
+          "year": 2021,
+          "url": "https://doi.org/10.1111/btp.13025"
+        },
+        {
+          "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+          "year": 2021,
+          "url": "https://doi.org/10.3897/herpetozoa.34.e54926"
+        }
+      ]
+    },
+    {
+      "id": "I4210163111",
+      "name": "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://secihti.mx",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
+          "year": 2025,
+          "url": "https://doi.org/10.7717/peerj.19136"
+        },
+        {
+          "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106477"
+        }
+      ]
+    },
+    {
+      "id": "I169046204",
+      "name": "Universidad Autónoma de Nuevo León",
+      "city": "San Nicolás de los Garza",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 25.74167,
+      "longitude": -100.30222,
+      "website": "https://www.uanl.mx/",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        },
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        }
+      ]
+    },
+    {
+      "id": "I122296185",
+      "name": "Universidad Autónoma de Tlaxcala",
+      "city": "Tlaxcala City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.31777,
+      "longitude": -98.23846,
+      "website": "https://uatx.mx",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        },
+        {
+          "title": "Modelling the present and future of Phrynosoma orbiculare habitat and wildfire distribution and their environmental niche overlap in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126753"
+        }
+      ]
+    },
+    {
+      "id": "I19894307",
+      "name": "Université de Montpellier",
+      "city": "Montpellier",
+      "country": "France",
+      "country_code": "FR",
+      "latitude": 43.61093,
+      "longitude": 3.87635,
+      "website": "https://umontpellier.fr",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        }
+      ]
+    },
+    {
+      "id": "I4210117822",
+      "name": "Diversité, adaptation et développement des plantes",
+      "city": "Montpellier",
+      "country": "France",
+      "country_code": "FR",
+      "latitude": 43.61093,
+      "longitude": 3.87635,
+      "website": "http://diade.ird.fr",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        }
+      ]
+    },
+    {
+      "id": "I4210166444",
+      "name": "Institut de Recherche pour le Développement",
+      "city": "Marseille",
+      "country": "France",
+      "country_code": "FR",
+      "latitude": 43.29695,
+      "longitude": 5.38107,
+      "website": "https://en.ird.fr/",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s11756-025-01905-8"
+        },
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        }
+      ]
+    },
+    {
+      "id": "I4389425368",
+      "name": "Consejo Mexiquense de Ciencia y Tecnología",
+      "city": "Toluca",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.28786,
+      "longitude": -99.65324,
+      "website": "https://comecyt.edomex.gob.mx",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Ecophysiological Suitability of Batrachochytrium dendrobatidis in Mexico",
+          "year": 2025,
+          "url": "https://doi.org/10.1007/s10393-025-01734-w"
+        },
+        {
+          "title": "Assessing functional connectivity and anthropogenic impacts on Ambystoma altamirani populations in Bosque De Agua, Central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.1007/s10344-024-01838-8"
+        }
+      ]
+    },
+    {
+      "id": "I134820265",
+      "name": "Consejo Superior de Investigaciones Científicas",
+      "city": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 40.4165,
+      "longitude": -3.70256,
+      "website": "https://www.csic.es/",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        },
+        {
+          "title": "Genetic variability and structure of jaguar (Panthera onca) in Mexican zoos",
+          "year": 2016,
+          "url": "https://doi.org/10.1007/s10709-015-9878-6"
+        }
+      ]
+    },
+    {
+      "id": "I65481309",
+      "name": "Autonomous University of Tamaulipas",
+      "city": "Ciudad Victoria",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 23.74061,
+      "longitude": -99.14364,
+      "website": "https://www.uat.edu.mx/",
+      "publications_count": 2,
+      "publications": [
+        {
+          "title": "Contrasting Climatic and Land-Use Scenarios Reveal Divergent Futures for the Mexican Narrow-Mouthed Toad, Amphibia, Microhylidae Hypopachus variolosus (Cope, 1866)",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/conservation6020073"
+        },
+        {
+          "title": "Negative effects of agricultural open-channel irrigation system on vertebrate populations in central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.7717/peerj.17818"
+        }
+      ]
+    },
+    {
+      "id": "I4387153549",
+      "name": "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco",
+      "city": "Guadalajara",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 20.67738,
+      "longitude": -103.34749,
+      "website": "https://www.ciatej.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Anticipating Pest Expansion Under Climate Change: Ecological Risks of Scyphophorus acupunctatus to Agave Species in Mexico",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s00267-026-02480-7"
+        }
+      ]
+    },
+    {
+      "id": "I126345244",
+      "name": "Portland State University",
+      "city": "Portland",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 45.5234489440918,
+      "longitude": -122.67620849609375,
+      "website": "https://www.pdx.edu/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+          "year": 2026,
+          "url": "https://doi.org/10.1111/csp2.70381"
+        }
+      ]
+    },
+    {
+      "id": "I2802326326",
+      "name": "The University of Texas Rio Grande Valley",
+      "city": "Edinburg",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 26.30174,
+      "longitude": -98.16334,
+      "website": "https://www.utrgv.edu/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Effect of artificial light on the orientation ability of green turtle hatchlings on Tortuguero Beach, Costa Rica",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127409"
+        }
+      ]
+    },
+    {
+      "id": "I1294345657",
+      "name": "Sea Turtle Conservancy",
+      "city": "Gainesville",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 29.65163,
+      "longitude": -82.32483,
+      "website": "https://conserveturtles.org",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Effect of artificial light on the orientation ability of green turtle hatchlings on Tortuguero Beach, Costa Rica",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127409"
+        }
+      ]
+    },
+    {
+      "id": "I165143802",
+      "name": "The University of Queensland",
+      "city": "Brisbane",
+      "country": "Australia",
+      "country_code": "AU",
+      "latitude": -27.46794,
+      "longitude": 153.02809,
+      "website": "https://www.uq.edu.au",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Effect of artificial light on the orientation ability of green turtle hatchlings on Tortuguero Beach, Costa Rica",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127409"
+        }
+      ]
+    },
+    {
+      "id": "I4405290914",
+      "name": "Centre for Biodiversity and Conservation Science",
+      "city": "Brisbane",
+      "country": "Australia",
+      "country_code": "AU",
+      "latitude": -27.46794,
+      "longitude": 153.02809,
+      "website": "https://cbcs.centre.uq.edu.au/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Effect of artificial light on the orientation ability of green turtle hatchlings on Tortuguero Beach, Costa Rica",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127409"
+        }
+      ]
+    },
+    {
+      "id": "I71999127",
+      "name": "Universitat de Barcelona",
+      "city": "Barcelona",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 41.38879,
+      "longitude": 2.15899,
+      "website": "https://web.ub.edu",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Forest cover loss in the Nevado de Toluca volcano protected area (Mexico) after the change to a less restrictive category in 2013",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s10531-022-02368-y"
+        }
+      ]
+    },
+    {
+      "id": "I68368234",
+      "name": "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.cinvestav.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+          "year": 2024,
+          "url": "https://doi.org/10.1016/j.jnc.2024.126607"
+        }
+      ]
+    },
+    {
+      "id": "I4405256261",
+      "name": "Instituto de Ciencias de la Atmósfera y Cambio Climático",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.atmosfera.unam.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jnc.2022.126235"
+        }
+      ]
+    },
+    {
+      "id": "I104854061",
+      "name": "Universidad Autónoma del Estado de Hidalgo",
+      "city": "Pachuca",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 20.11697,
+      "longitude": -98.73329,
+      "website": "http://www.uaeh.edu.mx/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+          "year": 2022,
+          "url": "https://doi.org/10.1016/j.jnc.2022.126235"
+        }
+      ]
+    },
+    {
+      "id": "I4210089289",
+      "name": "Estación Biológica de Doñana",
+      "city": "Seville",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 37.38283157348633,
+      "longitude": -5.973169803619385,
+      "website": "http://www.ebd.csic.es",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Genetic variability and structure of jaguar (Panthera onca) in Mexican zoos",
+          "year": 2016,
+          "url": "https://doi.org/10.1007/s10709-015-9878-6"
+        }
+      ]
+    },
+    {
+      "id": "I4210097172",
+      "name": "Colegio de Postgraduados",
+      "city": "Montecillo",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.45711,
+      "longitude": -98.90835,
+      "website": "https://www.colpos.mx/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Genetic variability and structure of jaguar (Panthera onca) in Mexican zoos",
+          "year": 2016,
+          "url": "https://doi.org/10.1007/s10709-015-9878-6"
+        }
+      ]
+    },
+    {
+      "id": "I196664497",
+      "name": "Autonomous University of San Luis Potosí",
+      "city": "San Luis Potosí City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 22.15234,
+      "longitude": -100.97135,
+      "website": "http://www.uaslp.mx/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Impact of different agricultural management practices on soil fertility in tomato crops under greenhouse conditions",
+          "year": 2025,
+          "url": "https://doi.org/10.1016/j.apsoil.2025.106622"
+        }
+      ]
+    },
+    {
+      "id": "I4210113921",
+      "name": "Centro Universitario Siglo XXI",
+      "city": "Zinacantepec",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 20.102916717529297,
+      "longitude": -98.76185607910156,
+      "website": "http://usigloxxi.edu.mx/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Negative effects of agricultural open-channel irrigation system on vertebrate populations in central Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.7717/peerj.17818"
+        }
+      ]
+    },
+    {
+      "id": "I4210097267",
+      "name": "Hospital Infantil de México Federico Gómez",
+      "city": "Mexico City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.42847,
+      "longitude": -99.12766,
+      "website": "https://www.himfg.edu.mx/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Metabolomic and Pharmacological Approaches for Exploring the Potential of Tanacetum parthenium L. Root Culture as a Source of Bioactive Phytochemicals",
+          "year": 2025,
+          "url": "https://doi.org/10.3390/ijms26157209"
+        }
+      ]
+    },
+    {
+      "id": "I4210154133",
+      "name": "Instituto de Ecología",
+      "city": "Xalapa",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.53124,
+      "longitude": -96.91589,
+      "website": "http://www.inecol.edu.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Metabolomic and Pharmacological Approaches for Exploring the Potential of Tanacetum parthenium L. Root Culture as a Source of Bioactive Phytochemicals",
+          "year": 2025,
+          "url": "https://doi.org/10.3390/ijms26157209"
+        }
+      ]
+    },
+    {
+      "id": "I20577493",
+      "name": "Denison University",
+      "city": "Granville",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 40.068119049072266,
+      "longitude": -82.51959991455078,
+      "website": "https://denison.edu",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        }
+      ]
+    },
+    {
+      "id": "I131249849",
+      "name": "Oregon State University",
+      "city": "Corvallis",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 44.56457,
+      "longitude": -123.26204,
+      "website": "https://oregonstate.edu",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        }
+      ]
+    },
+    {
+      "id": "I4405284955",
+      "name": "Universidad Nacional Autónoma de México, Facultad de Estudios Superiores Iztacala",
+      "city": "Tlalnepantla",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.54005,
+      "longitude": -99.19538,
+      "website": "https://www.iztacala.unam.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        }
+      ]
+    },
+    {
+      "id": "I1174212",
+      "name": "University of Southern California",
+      "city": "Los Angeles",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 34.05223,
+      "longitude": -118.24368,
+      "website": "https://usc.edu",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+          "year": 2025,
+          "url": "https://doi.org/10.1111/jbi.70116"
+        }
+      ]
+    },
+    {
+      "id": "I201324441",
+      "name": "University of Ferrara",
+      "city": "Ferrara",
+      "country": "Italy",
+      "country_code": "IT",
+      "latitude": 44.83804,
+      "longitude": 11.62057,
+      "website": "https://www.unife.it",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+          "year": 2022,
+          "url": "https://doi.org/10.3897/herpetozoa.35.e84297"
+        }
+      ]
+    },
+    {
+      "id": "I108290504",
+      "name": "University of Pisa",
+      "city": "Pisa",
+      "country": "Italy",
+      "country_code": "IT",
+      "latitude": 43.70853,
+      "longitude": 10.4036,
+      "website": "https://www.unipi.it",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+          "year": 2022,
+          "url": "https://doi.org/10.3897/herpetozoa.35.e84297"
+        }
+      ]
+    },
+    {
+      "id": "I4210120109",
+      "name": "Museo Nacional de Ciencias Naturales",
+      "city": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 40.416500091552734,
+      "longitude": -3.7025599479675293,
+      "website": "https://www.mncn.csic.es",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        }
+      ]
+    },
+    {
+      "id": "I87806610",
+      "name": "Ibero-American University Puebla",
+      "city": "Puebla City",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.04778,
+      "longitude": -98.20723,
+      "website": "https://www.iberopuebla.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        }
+      ]
+    },
+    {
+      "id": "I173755004",
+      "name": "Universidad Michoacana de San Nicolás de Hidalgo",
+      "city": "Morelia",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.70078,
+      "longitude": -101.18443,
+      "website": "https://www.umich.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        }
+      ]
+    },
+    {
+      "id": "I182083151",
+      "name": "Universidad Rey Juan Carlos",
+      "city": "Madrid",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 40.416500091552734,
+      "longitude": -3.7025599479675293,
+      "website": "https://www.urjc.es/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+          "year": 2024,
+          "url": "https://doi.org/10.32800/abc.2024.47.0247"
+        }
+      ]
+    },
+    {
+      "id": "I2803209242",
+      "name": "University of California System",
+      "city": "Oakland",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 37.80437,
+      "longitude": -122.2708,
+      "website": "https://www.universityofcalifornia.edu",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+          "year": 2021,
+          "url": "https://doi.org/10.3897/herpetozoa.34.e54926"
+        }
+      ]
+    },
+    {
+      "id": "I40120149",
+      "name": "University of Oxford",
+      "city": "Oxford",
+      "country": "United Kingdom",
+      "country_code": "GB",
+      "latitude": 51.75222,
+      "longitude": -1.25596,
+      "website": "https://www.ox.ac.uk",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Predation of Ambystoma altamirani (Caudata, Ambystomatidae) by Thamnophis scaliger (Squamata, Colubridae) and Crotalus triseriatus (Squamata, Viperidae) in Nevado de Toluca Volcano, Central Mexico",
+          "year": 2025,
+          "url": "https://doi.org/10.3897/neotropical.20.e145580"
+        }
+      ]
+    },
+    {
+      "id": "I4405263100",
+      "name": "Swedish University of Agricultural Sciences, Alnarp",
+      "city": "Alnarp",
+      "country": "Sweden",
+      "country_code": "SE",
+      "latitude": 55.65833,
+      "longitude": 13.08333,
+      "website": "https://www.slu.se/en/about-slu/visit-slu/locations-and-campuses/alnarp/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.actao.2026.104157"
+        }
+      ]
+    },
+    {
+      "id": "I173304897",
+      "name": "Universidad de Granada",
+      "city": "Granada",
+      "country": "Spain",
+      "country_code": "ES",
+      "latitude": 37.18817,
+      "longitude": -3.60667,
+      "website": "https://www.ugr.es",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Antibacterial activity of polysaccharides from the fruiting bodies of Boletus edulis and Lactarius indigo",
+          "year": 2026,
+          "url": "https://doi.org/10.32854/2h312d58"
+        }
+      ]
+    },
+    {
+      "id": "I4405252724",
+      "name": "Universidad Tecnológica de Zinacantepec",
+      "city": "Santa María del Monte",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.289730072021484,
+      "longitude": -99.82354736328125,
+      "website": "https://utzinacantepec.edomex.gob.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Green Synthesis of Ag/Cu Bimetallic Nanoparticles from Lycoperdon perlatum Polysaccharides: In Vitro Antimicrobial and In Vivo Wound-Healing Activity",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s44174-026-00768-0"
+        }
+      ]
+    },
+    {
+      "id": "I3132751762",
+      "name": "Villahermosa Institute of Technology",
+      "city": "Villahermosa",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 17.98689079284668,
+      "longitude": -92.93028259277344,
+      "website": "https://villahermosa.tecnm.mx",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "From Laboratory Simplicity to Ecological Realism: A Conceptual Framework for Interpreting Microplastic Effects on Seed Germination and Early Plant Development",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/microplastics5040195"
+        }
+      ]
+    },
+    {
+      "id": "I3133295647",
+      "name": "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas",
+      "city": "Chachapoyas",
+      "country": "Peru",
+      "country_code": "PE",
+      "latitude": -6.23169,
+      "longitude": -77.86903,
+      "website": "https://www.untrm.edu.pe",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Current and Future Potential Distribution of Five Neotropical Slipper Orchids (Phragmipedium sect. Phragmipedium, Orchidaceae)",
+          "year": 2026,
+          "url": "https://doi.org/10.3390/plants0004737325"
+        }
+      ]
+    }
+  ]
+}
