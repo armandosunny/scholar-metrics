@@ -1,0 +1,315 @@
+
+name: Update Scientific Coauthorship Network
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 14 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+  update-coauthors:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract coauthors from OpenAlex
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+
+        run: |
+          python3 <<'PY'
+
+          import os
+          import json
+          import time
+          from datetime import datetime, timezone
+          from urllib.request import urlopen, Request
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError, URLError
+
+          AUTHOR_ID = "A5013769149"
+          API_KEY = os.environ.get("OPENALEX_API_KEY")
+          BASE = "https://api.openalex.org"
+
+          if not API_KEY:
+              raise RuntimeError("OPENALEX_API_KEY is missing")
+
+          def short_id(value):
+              return (value or "").rstrip("/").split("/")[-1]
+
+          def api_get(endpoint, params=None):
+
+              params = dict(params or {})
+              params["api_key"] = API_KEY
+
+              url = (
+                  BASE + "/" +
+                  endpoint + "?" +
+                  urlencode(params)
+              )
+
+              for attempt in range(5):
+
+                  try:
+
+                      request = Request(
+                          url,
+                          headers={
+                              "User-Agent": "ConservationEcologyLab"
+                          }
+                      )
+
+                      with urlopen(request, timeout=60) as response:
+                          return json.load(response)
+
+                  except HTTPError as error:
+
+                      if error.code not in (
+                          429, 500, 502, 503, 504
+                      ):
+                          raise RuntimeError(
+                              f"OpenAlex HTTP error {error.code}"
+                          ) from None
+
+                  except (URLError, TimeoutError):
+                      pass
+
+                  time.sleep(2 ** attempt)
+
+              raise RuntimeError("OpenAlex request failed")
+
+          # 1. Retrieve principal investigator
+
+          profile = api_get("authors/" + AUTHOR_ID)
+
+          principal = {
+              "id": AUTHOR_ID,
+              "name": profile.get("display_name") or "Armando Sunny",
+              "orcid": profile.get("orcid"),
+              "openalex": "https://openalex.org/" + AUTHOR_ID
+          }
+
+          # 2. Retrieve articles and reviews
+
+          works = []
+          cursor = "*"
+          visited_cursors = set()
+
+          while cursor and cursor not in visited_cursors:
+
+              visited_cursors.add(cursor)
+
+              data = api_get(
+                  "works",
+                  {
+                      "filter": (
+                          "author.id:" + AUTHOR_ID +
+                          ",type:article|review"
+                      ),
+                      "per_page": 100,
+                      "cursor": cursor,
+                      "sort": "publication_year:desc",
+                      "select": (
+                          "id,doi,display_name,"
+                          "publication_year,authorships,"
+                          "cited_by_count"
+                      )
+                  }
+              )
+
+              results = data.get("results", [])
+
+              if not results:
+                  break
+
+              works.extend(results)
+
+              cursor = data.get(
+                  "meta", {}
+              ).get("next_cursor")
+
+          if not works:
+              raise RuntimeError("No publications found")
+
+          print("Retrieved works:", len(works))
+
+          # 3. Extract authors and publications
+
+          publications = []
+          unique_works = set()
+          coauthors = set()
+          skipped_authorships = 0
+
+          for work in works:
+
+              work_id = short_id(work.get("id"))
+
+              doi = work.get("doi")
+
+              work_key = (
+                  doi.lower() if doi else work_id
+              )
+
+              if not work_key or work_key in unique_works:
+                  continue
+
+              authors = {}
+
+              for authorship in work.get("authorships", []):
+
+                  author = authorship.get("author") or {}
+
+                  author_id = short_id(author.get("id"))
+
+                  if (
+                      not author_id or
+                      author_id == "A9999999999"
+                  ):
+                      skipped_authorships += 1
+                      continue
+
+                  affiliations = set()
+                  countries = set()
+
+                  for code in authorship.get("countries") or []:
+                      if code:
+                          countries.add(code)
+
+                  for institution in (
+                      authorship.get("institutions") or []
+                  ):
+
+                      name = institution.get("display_name")
+
+                      code = institution.get("country_code")
+
+                      if name:
+                          affiliations.add(name)
+
+                      if code:
+                          countries.add(code)
+
+                  if author_id not in authors:
+
+                      authors[author_id] = {
+                          "id": author_id,
+                          "name": (
+                              author.get("display_name")
+                              or author_id
+                          ),
+                          "orcid": author.get("orcid"),
+                          "institutions": set(),
+                          "countries": set()
+                      }
+
+                  authors[author_id]["institutions"].update(
+                      affiliations
+                  )
+
+                  authors[author_id]["countries"].update(
+                      countries
+                  )
+
+              # Ensure the focal author is present
+
+              if AUTHOR_ID not in authors:
+                  continue
+
+              unique_works.add(work_key)
+
+              author_list = []
+
+              for author_id, author_data in authors.items():
+
+                  author_data["institutions"] = sorted(
+                      author_data["institutions"]
+                  )
+
+                  author_data["countries"] = sorted(
+                      author_data["countries"]
+                  )
+
+                  author_list.append(author_data)
+
+                  if author_id != AUTHOR_ID:
+                      coauthors.add(author_id)
+
+              publications.append({
+                  "id": work_id,
+                  "title": (
+                      work.get("display_name")
+                      or "Untitled"
+                  ),
+                  "year": work.get("publication_year"),
+                  "url": doi or work.get("id"),
+                  "citations": work.get("cited_by_count") or 0,
+                  "authors": author_list
+              })
+
+          if not publications:
+              raise RuntimeError("No valid publications extracted")
+
+          # 4. Create network dataset
+
+          output = {
+              "source": "OpenAlex",
+              "updated": datetime.now(
+                  timezone.utc
+              ).date().isoformat(),
+              "principal_investigator": principal,
+              "publications_analyzed": len(publications),
+              "total_coauthors": len(coauthors),
+              "skipped_authorships": skipped_authorships,
+              "publications": publications
+          }
+
+          with open(
+              "coauthors.json",
+              "w",
+              encoding="utf-8"
+          ) as file:
+
+              json.dump(
+                  output,
+                  file,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          print("Network dataset generated")
+          print("Publications:", len(publications))
+          print("Unique coauthors:", len(coauthors))
+          print("Unidentified authorships:", skipped_authorships)
+
+          PY
+
+      - name: Save coauthorship network
+
+        run: |
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add coauthors.json
+
+          if git diff --cached --quiet; then
+
+            echo "No changes to commit"
+
+          else
+
+            git commit -m "Update scientific coauthorship network"
+
+            git pull --rebase
+
+            git push
+
+          fi
