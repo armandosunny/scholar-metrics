@@ -1,0 +1,416 @@
+
+name: Update Research Topics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 15 * * 1'
+
+permissions:
+  contents: write
+
+jobs:
+
+  update-topics:
+
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Extract research topics from OpenAlex
+
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+
+        run: |
+          python3 <<'PY'
+
+          import os
+          import json
+          import time
+
+          from datetime import datetime, timezone
+          from urllib.request import urlopen, Request
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError, URLError
+
+          AUTHOR_ID = "A5013769149"
+
+          API_KEY = os.environ.get("OPENALEX_API_KEY")
+
+          BASE = "https://api.openalex.org"
+
+          if not API_KEY:
+              raise RuntimeError("Missing OpenAlex API key")
+
+          def api_get(endpoint, params=None):
+
+              params = dict(params or {})
+
+              params["api_key"] = API_KEY
+
+              url = (
+                  BASE + "/" +
+                  endpoint + "?" +
+                  urlencode(params)
+              )
+
+              for attempt in range(5):
+
+                  try:
+
+                      request = Request(
+                          url,
+                          headers={
+                              "User-Agent": "ConservationEcologyLab"
+                          }
+                      )
+
+                      with urlopen(
+                          request,
+                          timeout=60
+                      ) as response:
+
+                          return json.load(response)
+
+                  except HTTPError as error:
+
+                      if error.code not in (
+                          429, 500, 502, 503, 504
+                      ):
+
+                          raise RuntimeError(
+                              f"OpenAlex HTTP error {error.code}"
+                          ) from None
+
+                  except (URLError, TimeoutError):
+                      pass
+
+                  time.sleep(2 ** attempt)
+
+              raise RuntimeError("Unable to connect to OpenAlex")
+
+          # 1. Retrieve all articles and reviews
+
+          works = []
+
+          cursor = "*"
+
+          visited = set()
+
+          while cursor and cursor not in visited:
+
+              visited.add(cursor)
+
+              data = api_get(
+
+                  "works",
+
+                  {
+                      "filter": (
+                          "author.id:" +
+                          AUTHOR_ID +
+                          ",type:article|review"
+                      ),
+
+                      "per_page": 100,
+
+                      "cursor": cursor,
+
+                      "sort": "publication_year:desc",
+
+                      "select": (
+                          "id,doi,display_name,"
+                          "publication_year,cited_by_count,"
+                          "primary_topic,topics,"
+                          "primary_location,open_access"
+                      )
+                  }
+
+              )
+
+              results = data.get("results", [])
+
+              if not results:
+                  break
+
+              works.extend(results)
+
+              cursor = data.get(
+                  "meta", {}
+              ).get("next_cursor")
+
+          if not works:
+              raise RuntimeError("No publications found")
+
+          print("Publications retrieved:", len(works))
+
+          # 2. Normalize classification
+
+          def classification(value):
+
+              if not isinstance(value, dict):
+                  return None
+
+              identifier = value.get("id")
+
+              name = value.get("display_name")
+
+              if not identifier or not name:
+                  return None
+
+              return {
+                  "id": identifier,
+                  "name": name
+              }
+
+          def normalize_topic(topic):
+
+              if not isinstance(topic, dict):
+                  return None
+
+              identifier = topic.get("id")
+
+              name = topic.get("display_name")
+
+              if not identifier or not name:
+                  return None
+
+              return {
+
+                  "id": identifier,
+
+                  "name": name,
+
+                  "score": topic.get("score"),
+
+                  "domain": classification(
+                      topic.get("domain")
+                  ),
+
+                  "field": classification(
+                      topic.get("field")
+                  ),
+
+                  "subfield": classification(
+                      topic.get("subfield")
+                  )
+
+              }
+
+          # 3. Extract publications and topics
+
+          publications = []
+
+          seen = set()
+
+          for work in works:
+
+              work_id = work.get("id")
+
+              doi = work.get("doi")
+
+              key = (
+                  doi.lower()
+                  if doi
+                  else work_id
+              )
+
+              if not key or key in seen:
+                  continue
+
+              seen.add(key)
+
+              primary_topic = normalize_topic(
+                  work.get("primary_topic")
+              )
+
+              topics = {}
+
+              if primary_topic:
+
+                  topics[primary_topic["id"]] = (
+                      primary_topic
+                  )
+
+              for item in work.get("topics") or []:
+
+                  topic = normalize_topic(item)
+
+                  if topic:
+
+                      topics[topic["id"]] = topic
+
+              location = (
+                  work.get("primary_location")
+                  or {}
+              )
+
+              source = (
+                  location.get("source")
+                  or {}
+              )
+
+              oa = (
+                  work.get("open_access")
+                  or {}
+              )
+
+              publications.append({
+
+                  "id": work_id,
+
+                  "title": (
+                      work.get("display_name")
+                      or "Untitled"
+                  ),
+
+                  "year": work.get(
+                      "publication_year"
+                  ),
+
+                  "doi": doi,
+
+                  "url": doi or work_id,
+
+                  "journal": source.get(
+                      "display_name"
+                  ),
+
+                  "citations": (
+                      work.get("cited_by_count")
+                      or 0
+                  ),
+
+                  "is_open_access": oa.get(
+                      "is_oa",
+                      False
+                  ),
+
+                  "oa_url": oa.get("oa_url"),
+
+                  "primary_topic": primary_topic,
+
+                  "topics": list(topics.values())
+
+              })
+
+          # 4. Summary
+
+          classified = [
+
+              work
+
+              for work in publications
+
+              if work["primary_topic"]
+
+          ]
+
+          topic_ids = {
+
+              topic["id"]
+
+              for work in publications
+
+              for topic in work["topics"]
+
+          }
+
+          subfield_ids = {
+
+              topic["subfield"]["id"]
+
+              for work in publications
+
+              for topic in work["topics"]
+
+              if topic["subfield"]
+
+          }
+
+          output = {
+
+              "source": "OpenAlex",
+
+              "author_id": AUTHOR_ID,
+
+              "updated": datetime.now(
+                  timezone.utc
+              ).date().isoformat(),
+
+              "publications_analyzed": len(
+                  publications
+              ),
+
+              "classified_publications": len(
+                  classified
+              ),
+
+              "total_topics": len(topic_ids),
+
+              "total_subfields": len(subfield_ids),
+
+              "publications": publications
+
+          }
+
+          # 5. Save research topics
+
+          with open(
+
+              "research-topics.json",
+
+              "w",
+
+              encoding="utf-8"
+
+          ) as file:
+
+              json.dump(
+
+                  output,
+
+                  file,
+
+                  ensure_ascii=False,
+
+                  indent=2
+
+              )
+
+          print("Research topics generated successfully")
+          print("Publications:", len(publications))
+          print("Classified publications:", len(classified))
+          print("Topics:", len(topic_ids))
+          print("Subfields:", len(subfield_ids))
+
+          PY
+
+      - name: Save research topics
+
+        run: |
+
+          git config user.name "github-actions[bot]"
+
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add research-topics.json
+
+          if git diff --cached --quiet; then
+
+            echo "No changes to commit"
+
+          else
+
+            git commit -m "Update research topics"
+
+            git pull --rebase
+
+            git push
+
+          fi
