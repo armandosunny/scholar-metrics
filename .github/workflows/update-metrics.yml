@@ -1,0 +1,139 @@
+name: Update Google Scholar Metrics
+
+on:
+  schedule:
+    - cron: "17 12 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-metrics:
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Retrieve Google Scholar metrics
+
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+
+        run: |
+          python3 <<'PYTHON'
+
+          import os
+          import json
+          import urllib.request
+          import urllib.parse
+          from datetime import datetime
+          from zoneinfo import ZoneInfo
+
+          author_id = "z1amYYQAAAAJ"
+
+          params = {
+              "engine": "google_scholar_author",
+              "author_id": author_id,
+              "hl": "en",
+              "api_key": os.environ["SERPAPI_KEY"]
+          }
+
+          url = (
+              "https://serpapi.com/search.json?"
+              + urllib.parse.urlencode(params)
+          )
+
+          try:
+              with urllib.request.urlopen(
+                  url, timeout=60
+              ) as response:
+                  data = json.load(response)
+
+          except Exception:
+              raise SystemExit(
+                  "Unable to retrieve Google Scholar metrics"
+              ) from None
+
+          if data.get("error"):
+              raise SystemExit(
+                  "SerpApi returned an error"
+              )
+
+          metrics = {}
+
+          for row in data.get(
+              "cited_by", {}
+          ).get("table", []):
+
+              for key, value in row.items():
+
+                  metrics[key] = value.get("all")
+
+          required = [
+              "citations",
+              "h_index",
+              "i10_index"
+          ]
+
+          if not all(
+              type(metrics.get(key)) is int
+              and metrics[key] >= 0
+              for key in required
+          ):
+
+              raise SystemExit(
+                  "Incomplete citation metrics"
+              )
+
+          result = {
+
+              "source": "Google Scholar",
+
+              "author_id": author_id,
+
+              "citations": metrics["citations"],
+
+              "h_index": metrics["h_index"],
+
+              "i10_index": metrics["i10_index"],
+
+              "updated": datetime.now(
+                  ZoneInfo("America/Mexico_City")
+              ).strftime("%Y-%m-%d")
+
+          }
+
+          with open(
+              "metrics.json",
+              "w",
+              encoding="utf-8"
+          ) as f:
+
+              json.dump(result, f, indent=2)
+
+          print("Metrics updated successfully")
+          print(json.dumps(result, indent=2))
+
+          PYTHON
+
+      - name: Save updated metrics
+
+        run: |
+
+          git config user.name "Scholar Metrics Bot"
+
+          git config user.email "actions@github.com"
+
+          git add metrics.json
+
+          if ! git diff --cached --quiet; then
+
+            git commit -m "Update Google Scholar metrics"
+
+            git push
+
+          fi
