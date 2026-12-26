@@ -1,0 +1,308 @@
+name: Update Scientific Collaboration Map
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-collaborations:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Retrieve scientific collaborations
+        env:
+          OPENALEX_API_KEY: ${{ secrets.OPENALEX_API_KEY }}
+        run: |
+          python <<'PY'
+          import os
+          import json
+          import time
+          import urllib.request
+          import urllib.parse
+          from collections import defaultdict
+          from datetime import datetime, timezone
+
+          AUTHOR_ID = "A5013769149"
+          HOME_ID = "I179647637"
+
+          API_KEY = os.environ.get("OPENALEX_API_KEY")
+
+          if not API_KEY:
+              raise RuntimeError("Missing OPENALEX_API_KEY")
+
+          BASE_URL = "https://api.openalex.org"
+
+          def short_id(value):
+              return (value or "").rstrip("/").split("/")[-1]
+
+          def api_get(path, params=None):
+              params = dict(params or {})
+              params["api_key"] = API_KEY
+
+              url = (
+                  BASE_URL + "/" + path +
+                  "?" + urllib.parse.urlencode(params)
+              )
+
+              for attempt in range(4):
+                  try:
+                      request = urllib.request.Request(
+                          url,
+                          headers={
+                              "User-Agent": "ConservationEcologyLab/1.0"
+                          }
+                      )
+
+                      with urllib.request.urlopen(
+                          request, timeout=60
+                      ) as response:
+                          result = json.load(response)
+
+                      time.sleep(0.15)
+                      return result
+
+                  except Exception:
+                      if attempt == 3:
+                          raise
+                      time.sleep(2 ** attempt)
+
+          # Retrieve publications
+
+          works = []
+          cursor = "*"
+
+          while cursor:
+              data = api_get(
+                  "works",
+                  {
+                      "filter": (
+                          "author.id:" + AUTHOR_ID +
+                          ",type:article|review"
+                      ),
+                      "per_page": 100,
+                      "cursor": cursor,
+                      "select": (
+                          "id,doi,title,publication_year,"
+                          "authorships"
+                      )
+                  }
+              )
+
+              results = data.get("results", [])
+              works.extend(results)
+
+              if not results:
+                  break
+
+              next_cursor = data.get(
+                  "meta", {}
+              ).get("next_cursor")
+
+              if next_cursor == cursor:
+                  break
+
+              cursor = next_cursor
+
+          if not works:
+              raise RuntimeError("No publications retrieved")
+
+          print("Publications retrieved:", len(works))
+
+          # Retrieve home institution
+
+          home_raw = api_get("institutions/" + HOME_ID)
+          home_geo = home_raw.get("geo") or {}
+
+          home = {
+              "id": HOME_ID,
+              "name": "Universidad Autónoma del Estado de México",
+              "city": home_geo.get("city") or "Toluca",
+              "country": home_geo.get("country") or "Mexico",
+              "country_code": "MX",
+              "latitude": home_geo.get("latitude"),
+              "longitude": home_geo.get("longitude")
+          }
+
+          if (
+              home["latitude"] is None or
+              home["longitude"] is None
+          ):
+              raise RuntimeError("Missing UAEMex coordinates")
+
+          # Identify coauthor institutions
+
+          institutions = defaultdict(dict)
+          seen_works = set()
+
+          for work in works:
+
+              work_key = work.get("doi") or work.get("id")
+
+              if not work_key or work_key in seen_works:
+                  continue
+
+              seen_works.add(work_key)
+
+              publication = {
+                  "title": work.get("title") or "Untitled",
+                  "year": work.get("publication_year"),
+                  "url": work.get("doi") or work.get("id")
+              }
+
+              for authorship in work.get("authorships", []):
+
+                  author = authorship.get("author") or {}
+                  author_id = short_id(author.get("id"))
+
+                  # Do not count the principal author's
+                  # own affiliations as coauthor affiliations
+
+                  if author_id == AUTHOR_ID:
+                      continue
+
+                  for institution in authorship.get(
+                      "institutions", []
+                  ):
+
+                      institution_id = short_id(
+                          institution.get("id")
+                      )
+
+                      if not institution_id:
+                          continue
+
+                      if institution_id == HOME_ID:
+                          continue
+
+                      institutions[institution_id][
+                          work_key
+                      ] = publication
+
+          # Retrieve geographic information
+
+          collaborators = []
+          missing_coordinates = 0
+
+          for institution_id, publications in institutions.items():
+
+              data = api_get(
+                  "institutions/" + institution_id
+              )
+
+              lineage = [
+                  short_id(x)
+                  for x in (data.get("lineage") or [])
+              ]
+
+              # Exclude UAEMex subunits
+
+              if HOME_ID in lineage:
+                  continue
+
+              geo = data.get("geo") or {}
+
+              latitude = geo.get("latitude")
+              longitude = geo.get("longitude")
+
+              country_code = (
+                  data.get("country_code") or
+                  geo.get("country_code")
+              )
+
+              if (
+                  latitude is None or
+                  longitude is None or
+                  not country_code
+              ):
+                  missing_coordinates += 1
+                  continue
+
+              papers = sorted(
+                  publications.values(),
+                  key=lambda x: x.get("year") or 0,
+                  reverse=True
+              )
+
+              collaborators.append({
+                  "id": institution_id,
+                  "name": data.get("display_name"),
+                  "city": geo.get("city"),
+                  "country": geo.get("country"),
+                  "country_code": country_code,
+                  "latitude": latitude,
+                  "longitude": longitude,
+                  "website": data.get("homepage_url"),
+                  "publications_count": len(papers),
+                  "publications": papers
+              })
+
+          collaborators.sort(
+              key=lambda x: x["publications_count"],
+              reverse=True
+          )
+
+          countries = sorted({
+              x["country_code"]
+              for x in collaborators
+          })
+
+          output = {
+              "source": "OpenAlex",
+              "author_id": AUTHOR_ID,
+              "updated": datetime.now(
+                  timezone.utc
+              ).strftime("%Y-%m-%d"),
+              "publications_analyzed": len(seen_works),
+              "institutions_count": len(collaborators),
+              "countries_count": len(countries),
+              "international_countries_count": len(
+                  [x for x in countries if x != "MX"]
+              ),
+              "institutions_without_location": missing_coordinates,
+              "home": home,
+              "institutions": collaborators
+          }
+
+          with open(
+              "collaborations.json",
+              "w",
+              encoding="utf-8"
+          ) as file:
+              json.dump(
+                  output,
+                  file,
+                  ensure_ascii=False,
+                  indent=2
+              )
+
+          print("Institutions:", len(collaborators))
+          print("Countries:", len(countries))
+          print("Successfully generated collaborations.json")
+          PY
+
+      - name: Commit updated collaboration data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+
+          git add collaborations.json
+
+          if git diff --cached --quiet; then
+            echo "No changes to commit"
+          else
+            git commit -m "Update scientific collaboration network"
+            git pull --rebase
+            git push
+          fi
