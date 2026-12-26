@@ -1,0 +1,5878 @@
+{
+  "source": "OpenAlex",
+  "updated": "2026-12-26",
+  "principal_investigator": {
+    "id": "A5013769149",
+    "name": "Armando Sunny",
+    "orcid": "https://orcid.org/0000-0003-4685-5322",
+    "openalex": "https://openalex.org/A5013769149"
+  },
+  "publications_analyzed": 72,
+  "total_coauthors": 169,
+  "skipped_authorships": 8,
+  "publications": [
+    {
+      "id": "W7254343774",
+      "title": "Current and Future Potential Distribution of Five Neotropical Slipper Orchids (Phragmipedium sect. Phragmipedium, Orchidaceae)",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/plants0004737325",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5042153934",
+          "name": "Jessy Patricia Arista",
+          "orcid": "https://orcid.org/0000-0001-8334-5538",
+          "institutions": [
+            "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+          ],
+          "countries": [
+            "PE"
+          ]
+        },
+        {
+          "id": "A5133151893",
+          "name": "Alexis Josué Sánchez-Lara",
+          "orcid": "https://orcid.org/0009-0009-9619-309X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5014663698",
+          "name": "Gerardo A. Salazar",
+          "orcid": "https://orcid.org/0000-0002-5203-5374",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5081236009",
+          "name": "Rubí N. Meza-Lázaro",
+          "orcid": "https://orcid.org/0000-0002-2680-5902",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055966136",
+          "name": "José D. Edquén",
+          "orcid": "https://orcid.org/0000-0002-7289-3974",
+          "institutions": [
+            "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+          ],
+          "countries": [
+            "PE"
+          ]
+        },
+        {
+          "id": "A5133522556",
+          "name": "Manuel Oliva-Cruz",
+          "orcid": "https://orcid.org/0000-0002-9670-0970",
+          "institutions": [
+            "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+          ],
+          "countries": [
+            "PE"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5170824943",
+          "name": "Ricardo Encina-Ruiz",
+          "orcid": null,
+          "institutions": [
+            "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+          ],
+          "countries": [
+            "PE"
+          ]
+        },
+        {
+          "id": "A5025588044",
+          "name": "Santos Leiva",
+          "orcid": "https://orcid.org/0000-0003-1710-1994",
+          "institutions": [
+            "Universidad Nacional Toribio Rodríguez de Mendoza de Amazonas"
+          ],
+          "countries": [
+            "PE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7220445299",
+      "title": "From Laboratory Simplicity to Ecological Realism: A Conceptual Framework for Interpreting Microplastic Effects on Seed Germination and Early Plant Development",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/microplastics5040195",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5107832102",
+          "name": "Antonio Priego Clemente",
+          "orcid": "https://orcid.org/0009-0002-7159-9498",
+          "institutions": [
+            "Villahermosa Institute of Technology"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5060895692",
+          "name": "Mario José Romellón Cerino",
+          "orcid": "https://orcid.org/0000-0002-8579-1280",
+          "institutions": [
+            "Villahermosa Institute of Technology"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5045813188",
+          "name": "Heriberto Cruz‐Martínez",
+          "orcid": "https://orcid.org/0000-0001-8967-1481",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7212110643",
+      "title": "Green Synthesis of Ag/Cu Bimetallic Nanoparticles from Lycoperdon perlatum Polysaccharides: In Vitro Antimicrobial and In Vivo Wound-Healing Activity",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s44174-026-00768-0",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5126973946",
+          "name": "O. Wilder Montiel-Lucio",
+          "orcid": "https://orcid.org/0009-0007-1786-6934",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061886511",
+          "name": "César Díaz-Talamantes",
+          "orcid": "https://orcid.org/0000-0003-1064-147X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5052651973",
+          "name": "Pedro Estanislao Acuña-Ávila",
+          "orcid": "https://orcid.org/0000-0002-1516-7853",
+          "institutions": [
+            "Universidad Tecnológica de Zinacantepec"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5066967705",
+          "name": "Raúl Alberto Morales Luckie",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5085872091",
+          "name": "Eduardo Lira-Díaz",
+          "orcid": "https://orcid.org/0000-0002-7419-275X",
+          "institutions": [
+            "Universidad de Guadalajara"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5025942768",
+          "name": "Carla Cervantes-Camacho",
+          "orcid": "https://orcid.org/0000-0003-1673-4204",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076420296",
+          "name": "Juan José Acevedo‐Fernández",
+          "orcid": "https://orcid.org/0000-0001-8306-1690",
+          "institutions": [
+            "Universidad Autónoma del Estado de Morelos"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5006189488",
+          "name": "Elizabeth Negrete‐León",
+          "orcid": "https://orcid.org/0000-0001-7065-4032",
+          "institutions": [
+            "Universidad Autónoma del Estado de Morelos"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5151220683",
+          "name": "María G. González Pedroza",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7203973864",
+      "title": "Effect of artificial light on the orientation ability of green turtle hatchlings on Tortuguero Beach, Costa Rica",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jnc.2026.127409",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5147873262",
+          "name": "AValeria Esparza-Guevara",
+          "orcid": null,
+          "institutions": [
+            "The University of Texas Rio Grande Valley",
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX",
+            "US"
+          ]
+        },
+        {
+          "id": "A5056037585",
+          "name": "Jaime Restrepo",
+          "orcid": "https://orcid.org/0000-0001-7473-4961",
+          "institutions": [
+            "Centre for Biodiversity and Conservation Science",
+            "Sea Turtle Conservancy",
+            "The University of Queensland"
+          ],
+          "countries": [
+            "AU",
+            "US"
+          ]
+        },
+        {
+          "id": "A5005284875",
+          "name": "Roldán Arturo Valverde",
+          "orcid": "https://orcid.org/0000-0002-8218-9673",
+          "institutions": [
+            "Sea Turtle Conservancy",
+            "The University of Texas Rio Grande Valley"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7196930457",
+      "title": "Effectiveness of conservation lands in Mexico for safeguarding terrestrial endemic species from the human‐induced extinction crisis",
+      "year": 2026,
+      "url": "https://doi.org/10.1111/csp2.70381",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Tecnológico Nacional de México",
+            "Universidad Nacional Autónoma de México",
+            "Universidad Politécnica de Puebla"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5010158705",
+          "name": "Timothy M. Eppley",
+          "orcid": "https://orcid.org/0000-0003-1456-6948",
+          "institutions": [
+            "Portland State University"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5088908765",
+          "name": "Guillermo A. Woolrich‐Piña",
+          "orcid": "https://orcid.org/0000-0002-3421-7246",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5048863413",
+          "name": "José I. González‐Rojas",
+          "orcid": "https://orcid.org/0000-0003-2740-7305",
+          "institutions": [
+            "Universidad Autónoma de Nuevo León"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027451262",
+          "name": "Heliot Zarza",
+          "orcid": "https://orcid.org/0000-0003-2127-0811",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5081365086",
+          "name": "Gerardo Ceballos",
+          "orcid": "https://orcid.org/0000-0001-8374-2656",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7197025652",
+      "title": "Geographic variation and allometry shape head morphology more than diet in the Mexican black-bellied garter snake (Thamnophis melanogaster)",
+      "year": 2026,
+      "url": "https://doi.org/10.7717/peerj.21624",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013575758",
+          "name": "Felipe Rodríguez-Romero",
+          "orcid": "https://orcid.org/0000-0003-4289-4623",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7165059172",
+      "title": "Contrasting Climatic and Land-Use Scenarios Reveal Divergent Futures for the Mexican Narrow-Mouthed Toad, Amphibia, Microhylidae Hypopachus variolosus (Cope, 1866)",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/conservation6020073",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5088419021",
+          "name": "Germán Martínez-Alva",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5092959907",
+          "name": "Irving Yahan Rojas-Velasco",
+          "orcid": "https://orcid.org/0009-0001-8736-3183",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5133151893",
+          "name": "Alexis Josué Sánchez-Lara",
+          "orcid": "https://orcid.org/0009-0009-9619-309X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5133032685",
+          "name": "Amanda Solano-Gómez",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5123492024",
+          "name": "Liliana Gutiérrez-Tovar",
+          "orcid": "https://orcid.org/0009-0002-0069-6848",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5006032254",
+          "name": "Leroy Soria-Díaz",
+          "orcid": "https://orcid.org/0000-0002-2412-3211",
+          "institutions": [
+            "Autonomous University of Tamaulipas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5022915240",
+          "name": "Claudia Cecilia Astudillo-Sánchez",
+          "orcid": "https://orcid.org/0000-0003-0300-0252",
+          "institutions": [
+            "Autonomous University of Tamaulipas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5071908772",
+          "name": "Luis Fernando Gopar Merino",
+          "orcid": "https://orcid.org/0000-0003-4212-547X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7163706508",
+      "title": "Biological Activity of Bimetallic Ag/Cu-NPs Produced from the Aqueous Extract of the Fungus Hericium erinaceus: Prospects for Potential Antimicrobial and Antitumor Tools",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/applbiosci5020046",
+      "citations": 1,
+      "authors": [
+        {
+          "id": "A5126963039",
+          "name": "Edwis R. García-Villavicencio",
+          "orcid": "https://orcid.org/0000-0002-4902-2759",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5085872091",
+          "name": "Eduardo Lira-Díaz",
+          "orcid": "https://orcid.org/0000-0002-7419-275X",
+          "institutions": [
+            "Universidad de Guadalajara"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061886511",
+          "name": "César Díaz-Talamantes",
+          "orcid": "https://orcid.org/0000-0003-1064-147X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076420296",
+          "name": "Juan José Acevedo‐Fernández",
+          "orcid": "https://orcid.org/0000-0001-8306-1690",
+          "institutions": [
+            "Universidad Autónoma del Estado de Morelos"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5064080335",
+          "name": "Gabriela Castañeda‐Corral",
+          "orcid": "https://orcid.org/0000-0002-1879-8159",
+          "institutions": [
+            "Universidad Autónoma del Estado de Morelos"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013482027",
+          "name": "Raul Alberto Morales‐Luckie",
+          "orcid": "https://orcid.org/0000-0002-7277-8650",
+          "institutions": [
+            "Universidad Autónoma del Estado de México",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7161112031",
+      "title": "Antibacterial activity of polysaccharides from the fruiting bodies of Boletus edulis and Lactarius indigo",
+      "year": 2026,
+      "url": "https://doi.org/10.32854/2h312d58",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5061886511",
+          "name": "César Díaz-Talamantes",
+          "orcid": "https://orcid.org/0000-0003-1064-147X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5070245879",
+          "name": "Carmen Jiménez-López",
+          "orcid": "https://orcid.org/0009-0002-8387-0919",
+          "institutions": [
+            "Universidad de Granada"
+          ],
+          "countries": [
+            "ES"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4412718475",
+      "title": "Anticipating Pest Expansion Under Climate Change: Ecological Risks of Scyphophorus acupunctatus to Agave Species in Mexico",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s00267-026-02480-7",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5067080605",
+          "name": "Gabriela I. Salazar‐Rivera",
+          "orcid": "https://orcid.org/0000-0003-3292-3013",
+          "institutions": [
+            "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5087611043",
+          "name": "José Luís Navarrete-Heredia",
+          "orcid": "https://orcid.org/0000-0002-3336-8528",
+          "institutions": [
+            "Universidad de Guadalajara"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5067060276",
+          "name": "Anne Gschaedler",
+          "orcid": "https://orcid.org/0000-0003-4372-7317",
+          "institutions": [
+            "Centro de Investigación y Asistencia en Tecnología y Diseño del Estado de Jalisco"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7155548291",
+      "title": "Mapping Risk Zones: niche overlap between Batrachochytrium dendrobatidis and endemic amphibians in Mexico’s Central-Southern Highlands",
+      "year": 2026,
+      "url": "https://doi.org/10.3897/natureconservation.63.163964",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5070386718",
+          "name": "Aldo Gómez-Benítez",
+          "orcid": "https://orcid.org/0000-0003-3346-9967",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5095772788",
+          "name": "Erika Adriana Reyes-Velázquez",
+          "orcid": "https://orcid.org/0009-0002-2105-7367",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5116499487",
+          "name": "J M Carmen-Cristóbal",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5133151893",
+          "name": "Alexis Josué Sánchez-Lara",
+          "orcid": "https://orcid.org/0009-0009-9619-309X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5088419021",
+          "name": "Germán Martínez-Alva",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7160487665",
+      "title": "Nanopartículas de plata biogénicas en el tratamiento del cáncer: mecanismos de acción, avances recientes y perspectivas futuras",
+      "year": 2026,
+      "url": "https://doi.org/10.22201/ceiich.24485691e.2026.37.69911",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5135578034",
+          "name": "Andrea Ramos-Terminel",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5135563188",
+          "name": "Melisa Díaz-Moncada",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5126963039",
+          "name": "Edwis R. García-Villavicencio",
+          "orcid": "https://orcid.org/0000-0002-4902-2759",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5126973946",
+          "name": "O. Wilder Montiel-Lucio",
+          "orcid": "https://orcid.org/0009-0007-1786-6934",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7151402922",
+      "title": "Climate-driven erosion of richness and evolutionary diversity and conservation shortfall in a salamander hotspot",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s10531-026-03346-4",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5099341335",
+          "name": "Luis Caloca-Peña",
+          "orcid": "https://orcid.org/0000-0002-3744-0320",
+          "institutions": [
+            "Universidad de Ciencias y Artes de Chiapas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5086468818",
+          "name": "Fredy A. Falconi-Briones",
+          "orcid": "https://orcid.org/0000-0002-9864-567X",
+          "institutions": [
+            "El Colegio de la Frontera Sur"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7150746168",
+      "title": "Climate-Driven Distribution of Edible Fungi in Central Mexico: Implications for Forest Sustainability",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/su18073571",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5133032685",
+          "name": "Amanda Solano-Gómez",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7213347048",
+      "title": "Microplásticos contra hongos micorrízicos: una batalla silenciosa bajo nuestros pies",
+      "year": 2026,
+      "url": "https://doi.org/10.28940/vocesdelsuelo.v4i1.2705",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5151845062",
+          "name": "Sofía Becerril González",
+          "orcid": null,
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7140089215",
+      "title": "Medicinal Potential and Bioactive Phytochemicals with Pharmacological Relevance of a Mexican Oyamel, Abies religiosa (Kunth) Schltdl. et Cham., Forest: A Review",
+      "year": 2026,
+      "url": "https://doi.org/10.3390/f17030396",
+      "citations": 1,
+      "authors": [
+        {
+          "id": "A5130391190",
+          "name": "Diana Perla Fuentes-Pérez",
+          "orcid": "https://orcid.org/0009-0003-6585-4955",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5130361628",
+          "name": "Natalia Mendez-Arreola",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5130358048",
+          "name": "Candy Anzaldo-Reyes",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5130342034",
+          "name": "María del Carmen Arista-Álvarez",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5063389267",
+          "name": "Aurelio Nieto-Trujillo",
+          "orcid": "https://orcid.org/0000-0001-9921-732X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076560901",
+          "name": "Gabriel Alfonso Gutiérrez‐Rebolledo",
+          "orcid": "https://orcid.org/0000-0002-2189-7908",
+          "institutions": [
+            "Instituto Politécnico Nacional"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5019246310",
+          "name": "Alicia Monserrat Vazquez-Marquez",
+          "orcid": "https://orcid.org/0000-0003-1416-4295",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5019477746",
+          "name": "Angélica Román‐Guerrero",
+          "orcid": "https://orcid.org/0000-0002-9686-0106",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7131795212",
+      "title": "Myconanotechnology: evaluation of Ag-Cu bimetallic nanoparticles synthesized by Ganoderma aff. australe against pathogens and cancer cells",
+      "year": 2026,
+      "url": "https://doi.org/10.1007/s10123-026-00793-5",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5126963039",
+          "name": "Edwis R. García-Villavicencio",
+          "orcid": "https://orcid.org/0000-0002-4902-2759",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5126973946",
+          "name": "O. Wilder Montiel-Lucio",
+          "orcid": "https://orcid.org/0009-0007-1786-6934",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5085872091",
+          "name": "Eduardo Lira-Díaz",
+          "orcid": "https://orcid.org/0000-0002-7419-275X",
+          "institutions": [
+            "Universidad de Guadalajara"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013482027",
+          "name": "Raul Alberto Morales‐Luckie",
+          "orcid": "https://orcid.org/0000-0002-7277-8650",
+          "institutions": [
+            "Universidad Autónoma del Estado de México",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061886511",
+          "name": "César Díaz-Talamantes",
+          "orcid": "https://orcid.org/0000-0003-1064-147X",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076420296",
+          "name": "Juan José Acevedo‐Fernández",
+          "orcid": "https://orcid.org/0000-0001-8306-1690",
+          "institutions": [
+            "Universidad Autónoma del Estado de Morelos"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7130734174",
+      "title": "Burning biodiversity: Wildfire probability and environmental exposure of endemic reptiles in the Trans-Mexican Volcanic Belt",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.actao.2026.104157",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5078809065",
+          "name": "Stéphane Couturier",
+          "orcid": "https://orcid.org/0000-0003-0564-879X",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5070386718",
+          "name": "Aldo Gómez-Benítez",
+          "orcid": "https://orcid.org/0000-0003-3346-9967",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5082009261",
+          "name": "Carlos Mastachi-Loza",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5022409597",
+          "name": "Sebastián Arenas",
+          "orcid": "https://orcid.org/0000-0002-2660-1109",
+          "institutions": [
+            "Swedish University of Agricultural Sciences, Alnarp"
+          ],
+          "countries": [
+            "SE"
+          ]
+        },
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7108462829",
+      "title": "Axantismo en el Sapo de Espuelas Mexicano, Spea multiplicata (Scaphiopodidae)",
+      "year": 2025,
+      "url": "https://doi.org/10.69905/bccr1d65",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5092959907",
+          "name": "Irving Yahan Rojas-Velasco",
+          "orcid": "https://orcid.org/0009-0001-8736-3183",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5123492024",
+          "name": "Liliana Gutiérrez-Tovar",
+          "orcid": "https://orcid.org/0009-0002-0069-6848",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5118866376",
+          "name": "Darian Alfonso Neria-Hernández",
+          "orcid": "https://orcid.org/0009-0003-9847-1053",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5051555799",
+          "name": "Octavio Iván Martínez Vaca-León",
+          "orcid": "https://orcid.org/0000-0002-2607-0184",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4417319582",
+      "title": "Human‐Induced Extinction Risk of the World's Crocodilians and Chelonians",
+      "year": 2025,
+      "url": "https://doi.org/10.1111/jbi.70116",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Tecnológico Nacional de México",
+            "Universidad Politécnica de Puebla"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5088908765",
+          "name": "Guillermo A. Woolrich‐Piña",
+          "orcid": "https://orcid.org/0000-0002-3421-7246",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5067633327",
+          "name": "Geoffrey R. Smith",
+          "orcid": "https://orcid.org/0000-0001-7115-649X",
+          "institutions": [
+            "Denison University"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5049515855",
+          "name": "William J. Ripple",
+          "orcid": "https://orcid.org/0000-0001-6557-3043",
+          "institutions": [
+            "Oregon State University"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5044834893",
+          "name": "Julio A. Lemos‐Espinal",
+          "orcid": "https://orcid.org/0000-0003-3952-9852",
+          "institutions": [
+            "Universidad Nacional Autónoma de México, Facultad de Estudios Superiores Iztacala"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5048589247",
+          "name": "Craig B. Stanford",
+          "orcid": "https://orcid.org/0009-0004-4034-3208",
+          "institutions": [
+            "University of Southern California"
+          ],
+          "countries": [
+            "US"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4416375485",
+      "title": "Impact of different agricultural management practices on soil fertility in tomato crops under greenhouse conditions",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.apsoil.2025.106622",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5093603751",
+          "name": "Vianii Cruz-López",
+          "orcid": "https://orcid.org/0009-0002-4756-8165",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5025922918",
+          "name": "Cesar Arturo Ilizaliturri-Hernandez",
+          "orcid": "https://orcid.org/0000-0001-9775-1254",
+          "institutions": [
+            "Autonomous University of San Luis Potosí"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083947981",
+          "name": "Ángeles Martínez‐Toledo",
+          "orcid": "https://orcid.org/0000-0002-0232-897X",
+          "institutions": [
+            "Autonomous University of San Luis Potosí"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5049908541",
+          "name": "Rafael Pérez Pacheco",
+          "orcid": "https://orcid.org/0000-0002-6559-2452",
+          "institutions": [
+            "Instituto Politécnico Nacional"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057484484",
+          "name": "Edwin Alfonso Zelaya-Benavidez",
+          "orcid": "https://orcid.org/0000-0003-2043-7747",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4414792849",
+      "title": "Assessment of the vulnerability of Spiny Lizards in Central Mexico under anthropogenic pressure: integrating habitat suitability, landscape connectivity, fragmentation and protected area coverage",
+      "year": 2025,
+      "url": "https://doi.org/10.3897/natureconservation.59.159660",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5079181409",
+          "name": "Jossye Vargas-Jaimes",
+          "orcid": "https://orcid.org/0000-0002-1281-7419",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5088908765",
+          "name": "Guillermo A. Woolrich‐Piña",
+          "orcid": "https://orcid.org/0000-0002-3421-7246",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5068390045",
+          "name": "Carlos Alejandro Rangel Patiño",
+          "orcid": "https://orcid.org/0000-0002-0439-2895",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5030557054",
+          "name": "Crystian Sadiel Venegas-Barrera",
+          "orcid": "https://orcid.org/0000-0002-4290-0838",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5063389267",
+          "name": "Aurelio Nieto-Trujillo",
+          "orcid": "https://orcid.org/0000-0001-9921-732X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5019246310",
+          "name": "Alicia Monserrat Vazquez-Marquez",
+          "orcid": "https://orcid.org/0000-0003-1416-4295",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5044904995",
+          "name": "Juan Carlos Guido-Patiño",
+          "orcid": "https://orcid.org/0000-0002-1662-8914",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4414758189",
+      "title": "Comunicación de riesgos en la salud: Reducción de la biodisponibilidad de plomo y arsénico en una población infantil del Nevado de Toluca, México",
+      "year": 2025,
+      "url": "https://doi.org/10.22201/fesz.23958723e.2025.756",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5088419021",
+          "name": "Germán Martínez-Alva",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5032816871",
+          "name": "María del Carmen Colín-Ferreyra",
+          "orcid": "https://orcid.org/0000-0003-3191-4297",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061791201",
+          "name": "Rafael Fernando Sánchez Barreto",
+          "orcid": "https://orcid.org/0000-0001-7525-9306",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5079134184",
+          "name": "Araceli Consuelo Hinojosa Juárez",
+          "orcid": "https://orcid.org/0000-0002-9100-9259",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4414447135",
+      "title": "Deciphering the effects of microplastics on arbuscular mycorrhizal fungi: Current knowledge and future research perspectives",
+      "year": 2025,
+      "url": "https://doi.org/10.1016/j.apsoil.2025.106477",
+      "citations": 9,
+      "authors": [
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5045813188",
+          "name": "Heriberto Cruz‐Martínez",
+          "orcid": "https://orcid.org/0000-0001-8967-1481",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5025116141",
+          "name": "Blanca González-Méndez",
+          "orcid": "https://orcid.org/0000-0002-9601-5906",
+          "institutions": [
+            "Instituto de Geología",
+            "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5040069395",
+          "name": "Elizabeth Chávez-García",
+          "orcid": "https://orcid.org/0000-0002-2151-9405",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4412833403",
+      "title": "Metabolomic and Pharmacological Approaches for Exploring the Potential of Tanacetum parthenium L. Root Culture as a Source of Bioactive Phytochemicals",
+      "year": 2025,
+      "url": "https://doi.org/10.3390/ijms26157209",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5063389267",
+          "name": "Aurelio Nieto-Trujillo",
+          "orcid": "https://orcid.org/0000-0001-9921-732X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5007799050",
+          "name": "Rosendo Luría-Pérez",
+          "orcid": "https://orcid.org/0000-0002-5822-6956",
+          "institutions": [
+            "Hospital Infantil de México Federico Gómez"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076255091",
+          "name": "Francisco Cruz‐Sosa",
+          "orcid": "https://orcid.org/0000-0002-7127-7264",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5041724997",
+          "name": "José Correa‐Basurto",
+          "orcid": "https://orcid.org/0000-0002-4973-5265",
+          "institutions": [
+            "Instituto Politécnico Nacional"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5041031783",
+          "name": "José A. Guerrero‐Analco",
+          "orcid": "https://orcid.org/0000-0003-0998-757X",
+          "institutions": [
+            "Instituto de Ecología"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5006487792",
+          "name": "Juan Luis Monribot‐Villanueva",
+          "orcid": "https://orcid.org/0000-0003-2394-0524",
+          "institutions": [
+            "Instituto de Ecología"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4412423198",
+      "title": "Ecophysiological Suitability of Batrachochytrium dendrobatidis in Mexico",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s10393-025-01734-w",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5070386718",
+          "name": "Aldo Gómez-Benítez",
+          "orcid": "https://orcid.org/0000-0003-3346-9967",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5095772788",
+          "name": "Erika Adriana Reyes-Velázquez",
+          "orcid": "https://orcid.org/0009-0002-2105-7367",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5004810547",
+          "name": "Karla Pelz-Serrano",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5118988506",
+          "name": "Laura Heredia-Bobadilla",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5029083716",
+          "name": "Víctor Ávila-Akerberg",
+          "orcid": "https://orcid.org/0000-0001-5369-0920",
+          "institutions": [
+            "Consejo Mexiquense de Ciencia y Tecnología"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7128234944",
+      "title": "Amenazas del Axolote de Arroyo: Impacto de las actividades humanas en su hábitat",
+      "year": 2025,
+      "url": "https://doi.org/10.29057/h.v7i2.13834",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5114750682",
+          "name": "Jaqueline Carolina Martínez-Valerio",
+          "orcid": "https://orcid.org/0009-0001-4886-7143",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4408945847",
+      "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
+      "year": 2025,
+      "url": "https://doi.org/10.7717/peerj.19136",
+      "citations": 14,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5107470753",
+          "name": "Clere Marmolejo",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5050461327",
+          "name": "Rodrigo Vidal-López",
+          "orcid": "https://orcid.org/0000-0002-5791-4618",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5086468818",
+          "name": "Fredy A. Falconi-Briones",
+          "orcid": "https://orcid.org/0000-0002-9864-567X",
+          "institutions": [
+            "El Colegio de la Frontera Sur"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5078644129",
+          "name": "Ángela P. Cuervo-Robayo",
+          "orcid": "https://orcid.org/0000-0002-8490-4095",
+          "institutions": [
+            "Secretaría de Ciencia, Humanidades, Tecnología e Innovación",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4408291552",
+      "title": "Mexican dusky rattlesnakes (Crotalus triseriatus) on Mexican sky islands: Morphometric variation and operative temperature relationships with local environmental variables",
+      "year": 2025,
+      "url": "https://doi.org/10.1007/s11756-025-01905-8",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5012921142",
+          "name": "Carmen Caballero‐Viñas",
+          "orcid": "https://orcid.org/0000-0002-7459-0846",
+          "institutions": [
+            "Instituto de Geología",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5022409597",
+          "name": "Sebastián Arenas",
+          "orcid": "https://orcid.org/0000-0002-2660-1109",
+          "institutions": [
+            "Diversité, adaptation et développement des plantes",
+            "Institut de Recherche pour le Développement",
+            "Université de Montpellier"
+          ],
+          "countries": [
+            "FR"
+          ]
+        },
+        {
+          "id": "A5012228815",
+          "name": "José Luis Jaramillo-Alba",
+          "orcid": null,
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5085409225",
+          "name": "Hibraim Adán Pérez‐Mendoza",
+          "orcid": "https://orcid.org/0000-0003-1073-9362",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5116573023",
+          "name": "Jonas Alvarez-Lopetez-Tello",
+          "orcid": null,
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4407743356",
+      "title": "Predation of Ambystoma altamirani (Caudata, Ambystomatidae) by Thamnophis scaliger (Squamata, Colubridae) and Crotalus triseriatus (Squamata, Viperidae) in Nevado de Toluca Volcano, Central Mexico",
+      "year": 2025,
+      "url": "https://doi.org/10.3897/neotropical.20.e145580",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5059869591",
+          "name": "Elisa Sandoval‐Serés",
+          "orcid": "https://orcid.org/0000-0001-9226-6495",
+          "institutions": [
+            "University of Oxford"
+          ],
+          "countries": [
+            "GB"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5012921142",
+          "name": "Carmen Caballero‐Viñas",
+          "orcid": "https://orcid.org/0000-0002-7459-0846",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4406314701",
+      "title": "Thermal ecology of the Mexican Garter Snake (Thamnophis eques): temporal and spatial variations",
+      "year": 2025,
+      "url": "https://doi.org/10.7717/peerj.18641",
+      "citations": 4,
+      "authors": [
+        {
+          "id": "A5030557054",
+          "name": "Crystian Sadiel Venegas-Barrera",
+          "orcid": "https://orcid.org/0000-0002-4290-0838",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W7154505073",
+      "title": "Evaluación del nicho ecológico de Buddleja cordata Kunth bajo escenarios de cambio climático y su potencial en la restauración ecológica",
+      "year": 2025,
+      "url": "https://doi.org/10.13140/rg.2.2.13023.01448",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5133151893",
+          "name": "Alexis Josué Sánchez-Lara",
+          "orcid": "https://orcid.org/0009-0009-9619-309X",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5133213432",
+          "name": "Hugo López-Camarillo",
+          "orcid": "https://orcid.org/0009-0008-0743-5759",
+          "institutions": [],
+          "countries": []
+        }
+      ]
+    },
+    {
+      "id": "W4405822205",
+      "title": "Parasite Fauna of the Blackbelly Garter Snake (Thamnophis melanogaster) in Central Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/d17010011",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5115666007",
+          "name": "Frida S. Silva-Trejo",
+          "orcid": null,
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5049914734",
+          "name": "Petra Sánchez Nava",
+          "orcid": "https://orcid.org/0000-0003-0925-9919",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5030557054",
+          "name": "Crystian Sadiel Venegas-Barrera",
+          "orcid": "https://orcid.org/0000-0002-4290-0838",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4405757556",
+      "title": "Representativeness, Complementarity, and Degree of Local Extirpation Risk for Thamnophis Species Inside and Outside of Protected Areas of Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.3390/ecologies5040041",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5030557054",
+          "name": "Crystian Sadiel Venegas-Barrera",
+          "orcid": "https://orcid.org/0000-0002-4290-0838",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034993126",
+          "name": "Ángel Rodríguez‐Moreno",
+          "orcid": "https://orcid.org/0000-0002-1577-2471",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5115633055",
+          "name": "Yeimi Alexandra Mendoza-Walle",
+          "orcid": null,
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5110551027",
+          "name": "Jorge Víctor Horta‐Vega",
+          "orcid": "https://orcid.org/0000-0002-5360-2684",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5048823880",
+          "name": "Itzel Rubí Rodríguez-de León",
+          "orcid": "https://orcid.org/0000-0003-1310-1866",
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5078407396",
+          "name": "Ausencio Azuara Domínguez",
+          "orcid": null,
+          "institutions": [
+            "Tecnológico Nacional de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4405610566",
+      "title": "FIRST DOCUMENTATION OF LEUCISM IN MEXICAN ENDEMIC MOLE SALAMANDERS: AMBYSTOMA ALTAMIRANI AND AMBYSTOMA LERMAENSE",
+      "year": 2024,
+      "url": "https://doi.org/10.1894/0038-4909-68.3.233",
+      "citations": 1,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5114750682",
+          "name": "Jaqueline Carolina Martínez-Valerio",
+          "orcid": "https://orcid.org/0009-0001-4886-7143",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5114750683",
+          "name": "Luis Duarte-De Jesus",
+          "orcid": null,
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4405073142",
+      "title": "Modelling the present and future distribution of Ambystoma altamirani in the Transmexican Volcanic Belt, Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.3897/natureconservation.56.139402",
+      "citations": 6,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5114750682",
+          "name": "Jaqueline Carolina Martínez-Valerio",
+          "orcid": "https://orcid.org/0009-0001-4886-7143",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5044904995",
+          "name": "Juan Carlos Guido-Patiño",
+          "orcid": "https://orcid.org/0000-0002-1662-8914",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4404960610",
+      "title": "Assessing the impact of human activities and land use change on livestock depredation by large carnivores in Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.32800/abc.2024.47.0247",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Universidad Politécnica de Puebla"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5046308852",
+          "name": "Vincenzo Penteriani",
+          "orcid": "https://orcid.org/0000-0002-9333-7846",
+          "institutions": [
+            "Consejo Superior de Investigaciones Científicas",
+            "Museo Nacional de Ciencias Naturales"
+          ],
+          "countries": [
+            "ES"
+          ]
+        },
+        {
+          "id": "A5049557448",
+          "name": "Romeo A. Saldaña‐Vázquez",
+          "orcid": "https://orcid.org/0000-0002-6442-772X",
+          "institutions": [
+            "Ibero-American University Puebla"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5048863413",
+          "name": "José I. González‐Rojas",
+          "orcid": "https://orcid.org/0000-0003-2740-7305",
+          "institutions": [
+            "Universidad Autónoma de Nuevo León"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5103077276",
+          "name": "Joaquín Calatayud",
+          "orcid": "https://orcid.org/0000-0001-9056-4149",
+          "institutions": [
+            "Universidad Rey Juan Carlos"
+          ],
+          "countries": [
+            "ES"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4404622083",
+      "title": "FIRST DOCUMENTATION OF LEUCISM IN MEXICAN ENDEMIC MOLE SALAMANDERS: AMBYSTOMA ALTAMIRANI AND AMBYSTOMA LERMAENSE",
+      "year": 2024,
+      "url": "https://doi.org/10.1894/0038-4909-68.3.186",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5114750682",
+          "name": "Jaqueline Carolina Martínez-Valerio",
+          "orcid": "https://orcid.org/0009-0001-4886-7143",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5114750683",
+          "name": "Luis Duarte-De Jesus",
+          "orcid": null,
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4403561878",
+      "title": "Modelling the present and future of Phrynosoma orbiculare habitat and wildfire distribution and their environmental niche overlap in Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.jnc.2024.126753",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5094242766",
+          "name": "Tamara Rubio-Blanco",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma de Tlaxcala",
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Autónoma del Estado de México",
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4402499889",
+      "title": "Assessing Present and Future Potential Distributions of Sagittaria macrophylla Zucc. and Sagittaria latifolia Willd. in Mexico under Various Climate Models and Timeframes",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s13157-024-01848-x",
+      "citations": 3,
+      "authors": [
+        {
+          "id": "A5107166065",
+          "name": "Marisol Martinez-Martinez",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5054236025",
+          "name": "Carmen Zepeda-Gómez",
+          "orcid": "https://orcid.org/0000-0002-2555-0557",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5057611990",
+          "name": "María Elena Estrada-Zúñiga",
+          "orcid": "https://orcid.org/0000-0002-5966-1423",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000708687",
+          "name": "Cristina Burrola-Aguilar",
+          "orcid": "https://orcid.org/0000-0003-3499-8668",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5091631525",
+          "name": "María Guadalupe González-Pedroza",
+          "orcid": "https://orcid.org/0000-0002-6095-9673",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4401498074",
+      "title": "Assessing functional connectivity and anthropogenic impacts on Ambystoma altamirani populations in Bosque De Agua, Central Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s10344-024-01838-8",
+      "citations": 11,
+      "authors": [
+        {
+          "id": "A5095707720",
+          "name": "Jessica Ruiz-Reyes",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5029083716",
+          "name": "Víctor Ávila-Akerberg",
+          "orcid": "https://orcid.org/0000-0001-5369-0920",
+          "institutions": [
+            "Consejo Mexiquense de Ciencia y Tecnología"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5024345205",
+          "name": "Moíses Tejocote-Pérez",
+          "orcid": "https://orcid.org/0000-0002-1149-0637",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5016268792",
+          "name": "Jonás Álvarez‐Lopeztello",
+          "orcid": "https://orcid.org/0000-0002-2705-6747",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4401036304",
+      "title": "Negative effects of agricultural open-channel irrigation system on vertebrate populations in central Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.7717/peerj.17818",
+      "citations": 7,
+      "authors": [
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5006032254",
+          "name": "Leroy Soria-Díaz",
+          "orcid": "https://orcid.org/0000-0002-2412-3211",
+          "institutions": [
+            "Autonomous University of Tamaulipas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5094242766",
+          "name": "Tamara Rubio-Blanco",
+          "orcid": null,
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5022915240",
+          "name": "Claudia Cecilia Astudillo-Sánchez",
+          "orcid": "https://orcid.org/0000-0003-0300-0252",
+          "institutions": [
+            "Autonomous University of Tamaulipas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5105107319",
+          "name": "Victor Mundo",
+          "orcid": null,
+          "institutions": [
+            "Centro Universitario Siglo XXI"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4400821161",
+      "title": "Direct fire-induced reptile mortality in the Sierra Morelos natural protected area (Mexico)",
+      "year": 2024,
+      "url": "https://doi.org/10.3897/herpetozoa.37.e116376",
+      "citations": 10,
+      "authors": [
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5078809065",
+          "name": "Stéphane Couturier",
+          "orcid": "https://orcid.org/0000-0003-0564-879X",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5104800380",
+          "name": "Rodrigo Dotor-Diego",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5094242768",
+          "name": "Ricardo Martínez-Díaz-González",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4400116480",
+      "title": "Maximum egg mass size of Ambystoma altamirani (Caudata: Ambystomatidae)",
+      "year": 2024,
+      "url": "https://doi.org/10.11606/issn.2316-9079.v23i1p79-85",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5093661563",
+          "name": "Elisa Reyes-Olivares",
+          "orcid": "https://orcid.org/0009-0006-0380-1892",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4399889716",
+      "title": "New montane records for the Vulnerable Long-nosed Bromeliad Salamander, Dendrotriton megarhinus (Rabb, 1960) (Caudata, Plethodontidae), from Cerro La Bola, Chiapas, México",
+      "year": 2024,
+      "url": "https://doi.org/10.15560/20.3.771",
+      "citations": 1,
+      "authors": [
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5099341335",
+          "name": "Luis Caloca-Peña",
+          "orcid": "https://orcid.org/0000-0002-3744-0320",
+          "institutions": [
+            "Universidad de Ciencias y Artes de Chiapas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5015246346",
+          "name": "Luis Antonio Muñoz Alonso",
+          "orcid": "https://orcid.org/0000-0002-0225-0332",
+          "institutions": [
+            "El Colegio de la Frontera Sur"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4394850653",
+      "title": "Niche overlap by invasion of Oncorhynchus mykiss on the habitat of its amphibian prey in central Mexico",
+      "year": 2024,
+      "url": "https://doi.org/10.1007/s10530-024-03304-7",
+      "citations": 15,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5095707720",
+          "name": "Jessica Ruiz-Reyes",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5029083716",
+          "name": "Víctor Ávila-Akerberg",
+          "orcid": "https://orcid.org/0000-0001-5369-0920",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5093661563",
+          "name": "Elisa Reyes-Olivares",
+          "orcid": "https://orcid.org/0009-0006-0380-1892",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5095707721",
+          "name": "Sara García-Rendon",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4393167105",
+      "title": "Predicting the effects of climate and land use changes on small rattlesnakes in central Mexico: Insights for conservation planning",
+      "year": 2024,
+      "url": "https://doi.org/10.1016/j.jnc.2024.126607",
+      "citations": 13,
+      "authors": [
+        {
+          "id": "A5094242766",
+          "name": "Tamara Rubio-Blanco",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma de Tlaxcala",
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5094242768",
+          "name": "Ricardo Martínez-Díaz-González",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5044904995",
+          "name": "Juan Carlos Guido-Patiño",
+          "orcid": "https://orcid.org/0000-0002-1662-8914",
+          "institutions": [
+            "Centro de Investigación y de Estudios Avanzados del Instituto Politécnico Nacional"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5022409597",
+          "name": "Sebastián Arenas",
+          "orcid": "https://orcid.org/0000-0002-2660-1109",
+          "institutions": [
+            "Diversité, adaptation et développement des plantes",
+            "Institut de Recherche pour le Développement",
+            "Université de Montpellier"
+          ],
+          "countries": [
+            "FR"
+          ]
+        },
+        {
+          "id": "A5012921142",
+          "name": "Carmen Caballero‐Viñas",
+          "orcid": "https://orcid.org/0000-0002-7459-0846",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5094242767",
+          "name": "Alesia Darinka Ramos-Olguin",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4390612170",
+      "title": "El manejo del hábitat en la conservación de la biodiversidad",
+      "year": 2024,
+      "url": "https://doi.org/10.29057/h.v6i1.11115",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5093661563",
+          "name": "Elisa Reyes-Olivares",
+          "orcid": "https://orcid.org/0009-0006-0380-1892",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4387966126",
+      "title": "Modelling the effects of climate and land-cover changes on the potential distribution and landscape connectivity of three earth snakes (Genus Conopsis, Günther 1858) in central Mexico",
+      "year": 2023,
+      "url": "https://doi.org/10.1007/s00114-023-01880-7",
+      "citations": 18,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5012921142",
+          "name": "Carmen Caballero‐Viñas",
+          "orcid": "https://orcid.org/0000-0002-7459-0846",
+          "institutions": [
+            "Instituto de Geología",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034787784",
+          "name": "Yuriana Gómez‐Ortiz",
+          "orcid": "https://orcid.org/0000-0002-1737-3941",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Universidad Politécnica de Puebla"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4293483965",
+      "title": "Potential Distribution and Connectivity for Two Plethodontid Salamanders: Conservation Areas and Landscape Corridors for Two Endemic Species of México and Guatemala",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s00267-022-01700-0",
+      "citations": 12,
+      "authors": [
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5007593111",
+          "name": "Xareni P. Pacheco",
+          "orcid": "https://orcid.org/0000-0002-6380-4570",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5015246346",
+          "name": "Luis Antonio Muñoz Alonso",
+          "orcid": "https://orcid.org/0000-0002-0225-0332",
+          "institutions": [
+            "El Colegio de la Frontera Sur"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4285492851",
+      "title": "A tale about vipers’ tails: phylogeography of black-tailed rattlesnakes",
+      "year": 2022,
+      "url": "https://doi.org/10.3897/herpetozoa.35.e84297",
+      "citations": 9,
+      "authors": [
+        {
+          "id": "A5055258089",
+          "name": "Víctor Hugo Muñoz-Mora",
+          "orcid": "https://orcid.org/0009-0003-4532-6733",
+          "institutions": [
+            "University of Ferrara"
+          ],
+          "countries": [
+            "IT"
+          ]
+        },
+        {
+          "id": "A5061295823",
+          "name": "Marco Suárez‐Atilano",
+          "orcid": null,
+          "institutions": [
+            "University of California, Berkeley"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5015503001",
+          "name": "Ferruccio Maltagliati",
+          "orcid": "https://orcid.org/0000-0002-4683-8648",
+          "institutions": [
+            "University of Pisa"
+          ],
+          "countries": [
+            "IT"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5018983900",
+          "name": "Alejandro Carbajal‐Saucedo",
+          "orcid": "https://orcid.org/0000-0002-3677-6228",
+          "institutions": [],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5051626368",
+          "name": "Ruth Percino‐Daniel",
+          "orcid": "https://orcid.org/0000-0003-2251-5235",
+          "institutions": [
+            "Universidad de Ciencias y Artes de Chiapas"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5002740389",
+          "name": "Joachim Langeneck",
+          "orcid": "https://orcid.org/0000-0003-3665-8683",
+          "institutions": [
+            "University of Pisa"
+          ],
+          "countries": [
+            "IT"
+          ]
+        },
+        {
+          "id": "A5046872737",
+          "name": "Maristella D’Addario",
+          "orcid": "https://orcid.org/0000-0002-2130-4770",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4283742748",
+      "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
+      "year": 2022,
+      "url": "https://doi.org/10.1016/j.jnc.2022.126235",
+      "citations": 18,
+      "authors": [
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Autónoma Metropolitana",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027238690",
+          "name": "Constantino González‐Salazar",
+          "orcid": "https://orcid.org/0000-0001-7347-714X",
+          "institutions": [
+            "Instituto de Ciencias de la Atmósfera y Cambio Climático",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5008884968",
+          "name": "Fernando Ruíz‐Gutiérrez",
+          "orcid": "https://orcid.org/0000-0003-4105-3734",
+          "institutions": [
+            "Universidad Autónoma del Estado de Hidalgo"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5005454682",
+          "name": "Cuauhtémoc Chávez",
+          "orcid": "https://orcid.org/0000-0003-2201-4748",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4211203507",
+      "title": "Forest cover loss in the Nevado de Toluca volcano protected area (Mexico) after the change to a less restrictive category in 2013",
+      "year": 2022,
+      "url": "https://doi.org/10.1007/s10531-022-02368-y",
+      "citations": 21,
+      "authors": [
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Autónoma Metropolitana",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5050116839",
+          "name": "Joel Segarra",
+          "orcid": "https://orcid.org/0000-0001-9885-9574",
+          "institutions": [
+            "Universitat de Barcelona"
+          ],
+          "countries": [
+            "ES"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5078809065",
+          "name": "Stéphane Couturier",
+          "orcid": "https://orcid.org/0000-0003-0564-879X",
+          "institutions": [
+            "Instituto de Geografía",
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W3212586052",
+      "title": "Análisis de la categoría de riesgo de los ajolotes de arroyos de alta montaña (Caudata: Ambystoma)",
+      "year": 2021,
+      "url": "https://doi.org/10.21829/azm.2021.3712315",
+      "citations": 15,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W3208667655",
+      "title": "Genetic diversity and functional connectivity of a critically endangered salamander",
+      "year": 2021,
+      "url": "https://doi.org/10.1111/btp.13025",
+      "citations": 21,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5097135728",
+          "name": "Monserrat López‐Sánchez",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061295823",
+          "name": "Marco Suárez‐Atilano",
+          "orcid": null,
+          "institutions": [
+            "University of California, Berkeley"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W3201361459",
+      "title": "Impact of climate and land cover changes on the potential distribution of four endemic salamanders in Mexico",
+      "year": 2021,
+      "url": "https://doi.org/10.1016/j.jnc.2021.126066",
+      "citations": 30,
+      "authors": [
+        {
+          "id": "A5079181409",
+          "name": "Jossye Vargas-Jaimes",
+          "orcid": "https://orcid.org/0000-0002-1281-7419",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5062984839",
+          "name": "Erik Joaquín Torres‐Romero",
+          "orcid": "https://orcid.org/0000-0002-1078-9223",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5071908772",
+          "name": "Luis Fernando Gopar Merino",
+          "orcid": "https://orcid.org/0000-0003-4212-547X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5007593111",
+          "name": "Xareni P. Pacheco",
+          "orcid": "https://orcid.org/0000-0002-6380-4570",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5087781060",
+          "name": "Tania Garrido-Garduño",
+          "orcid": "https://orcid.org/0000-0003-4960-3825",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5005454682",
+          "name": "Cuauhtémoc Chávez",
+          "orcid": "https://orcid.org/0000-0003-2201-4748",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W3128386625",
+      "title": "A Salamander tale: Relative abundance, morphometrics and microhabitat of the critically endangered Mexican salamander Pseudoeurycea robertsi (Taylor, 1939)",
+      "year": 2021,
+      "url": "https://doi.org/10.3897/herpetozoa.34.e54926",
+      "citations": 5,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [
+            "Universidad Intercultural del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5012921142",
+          "name": "Carmen Caballero‐Viñas",
+          "orcid": "https://orcid.org/0000-0002-7459-0846",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061295823",
+          "name": "Marco Suárez‐Atilano",
+          "orcid": null,
+          "institutions": [
+            "University of California System",
+            "University of California, Berkeley"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W3004201993",
+      "title": "Genetic diversity and structure of two populations of Ambystoma altamirani and A. rivulare of the trans-Mexican volcanic belt.",
+      "year": 2021,
+      "url": "https://openalex.org/W3004201993",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5076196419",
+          "name": "Vilchis Om",
+          "orcid": null,
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5021440242",
+          "name": "Madrigal Ea",
+          "orcid": null,
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5056116377",
+          "name": "Obadilla Rlh",
+          "orcid": null,
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5027515356",
+          "name": "Akerberg Va",
+          "orcid": null,
+          "institutions": [],
+          "countries": []
+        }
+      ]
+    },
+    {
+      "id": "W2979885204",
+      "title": "Genetic diversity and structure of two endangered mole salamander species of the Trans-Mexican Volcanic Belt",
+      "year": 2019,
+      "url": "https://doi.org/10.3897/herpetozoa.32.e38023",
+      "citations": 10,
+      "authors": [
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5029083716",
+          "name": "Víctor Ávila-Akerberg",
+          "orcid": "https://orcid.org/0000-0001-5369-0920",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2961946460",
+      "title": "Local and landscape drivers of the number of individuals and genetic diversity of a microendemic and critically endangered salamander",
+      "year": 2019,
+      "url": "https://doi.org/10.1007/s10980-019-00871-2",
+      "citations": 22,
+      "authors": [
+        {
+          "id": "A5057795805",
+          "name": "Víctor Arroyo‐Rodríguez",
+          "orcid": "https://orcid.org/0000-0002-0858-0324",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5041444658",
+          "name": "Arlene Aguilera-Hernández",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2954373229",
+      "title": "Potential distribution and habitat connectivity of Crotalus triseriatus in Central Mexico",
+      "year": 2019,
+      "url": "https://doi.org/10.3897/herpetozoa.32.e36361",
+      "citations": 23,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5056053164",
+          "name": "Fabiola Judith Gandarilla-Aizpuro",
+          "orcid": null,
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2921534382",
+      "title": "Genetic diversity and demography of the critically endangered Roberts’ false brook salamander (Pseudoeurycea robertsi) in Central Mexico",
+      "year": 2019,
+      "url": "https://doi.org/10.1007/s10709-019-00058-2",
+      "citations": 14,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5029848561",
+          "name": "Luis Duarte-deJesus",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5041444658",
+          "name": "Arlene Aguilera-Hernández",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5055566159",
+          "name": "Fabiola Ramírez‐Corona",
+          "orcid": "https://orcid.org/0000-0002-6723-5440",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5061295823",
+          "name": "Marco Suárez‐Atilano",
+          "orcid": null,
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5051626368",
+          "name": "Ruth Percino‐Daniel",
+          "orcid": "https://orcid.org/0000-0003-2251-5235",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2897530488",
+      "title": "Genetic diversity and structure of Crotalus triseriatus, a rattlesnake of central Mexico",
+      "year": 2018,
+      "url": "https://doi.org/10.1007/s12041-018-1004-y",
+      "citations": 21,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2798131007",
+      "title": "Present and future ecological niche modeling of garter snake species from the Trans-Mexican Volcanic Belt",
+      "year": 2018,
+      "url": "https://doi.org/10.7717/peerj.4618",
+      "citations": 56,
+      "authors": [
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5083659266",
+          "name": "Javier Manjarrez",
+          "orcid": "https://orcid.org/0000-0003-3053-3257",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5047013948",
+          "name": "Uri Omar García‐Vázquez",
+          "orcid": "https://orcid.org/0000-0003-2963-0981",
+          "institutions": [
+            "Universidad Nacional Autónoma de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5046872737",
+          "name": "Maristella D’Addario",
+          "orcid": "https://orcid.org/0000-0002-2130-4770",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2768756321",
+      "title": "Genetic variability and structure of an isolated population of Ambystoma altamirani, a mole salamander that lives in the mountains of one of the largest urban areas in the world",
+      "year": 2017,
+      "url": "https://doi.org/10.1007/s12041-017-0823-6",
+      "citations": 18,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013301570",
+          "name": "Daniel Martínez-Gómez",
+          "orcid": "https://orcid.org/0000-0001-8051-8210",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027181832",
+          "name": "Germán David Mendoza Martínez",
+          "orcid": "https://orcid.org/0000-0002-8613-6464",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2605123177",
+      "title": "Potential distribution of the endemic imbricate alligator lizard (Barisia imbricata imbricata) in highlands of central Mexico",
+      "year": 2017,
+      "url": "https://doi.org/10.1163/15685381-00003092",
+      "citations": 28,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5102791772",
+          "name": "Andrea González‐Fernández",
+          "orcid": "https://orcid.org/0000-0002-2528-6995",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5046872737",
+          "name": "Maristella D’Addario",
+          "orcid": "https://orcid.org/0000-0002-2130-4770",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2539782202",
+      "title": "Genetic structure and diversity in an isolated population of an endemic mole salamander (Ambystoma rivulare Taylor, 1940) of central Mexico",
+      "year": 2016,
+      "url": "https://doi.org/10.1007/s10709-016-9935-9",
+      "citations": 18,
+      "authors": [
+        {
+          "id": "A5034271918",
+          "name": "Rosa Laura Heredia-Bobadilla",
+          "orcid": "https://orcid.org/0000-0002-2250-6286",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013301570",
+          "name": "Daniel Martínez-Gómez",
+          "orcid": "https://orcid.org/0000-0001-8051-8210",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027181832",
+          "name": "Germán David Mendoza Martínez",
+          "orcid": "https://orcid.org/0000-0002-8613-6464",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2254229779",
+      "title": "Genetic variability and structure of jaguar (Panthera onca) in Mexican zoos",
+      "year": 2016,
+      "url": "https://doi.org/10.1007/s10709-015-9878-6",
+      "citations": 17,
+      "authors": [
+        {
+          "id": "A5008753147",
+          "name": "Pilar Rueda-Zozaya",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027181832",
+          "name": "Germán David Mendoza Martínez",
+          "orcid": "https://orcid.org/0000-0002-8613-6464",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013301570",
+          "name": "Daniel Martínez-Gómez",
+          "orcid": "https://orcid.org/0000-0001-8051-8210",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5086220297",
+          "name": "José Antonio Godoy",
+          "orcid": "https://orcid.org/0000-0001-7502-9471",
+          "institutions": [
+            "Consejo Superior de Investigaciones Científicas",
+            "Estación Biológica de Doñana"
+          ],
+          "countries": [
+            "ES"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5000813972",
+          "name": "Francisço Palomares",
+          "orcid": "https://orcid.org/0000-0002-4655-7205",
+          "institutions": [
+            "Consejo Superior de Investigaciones Científicas",
+            "Estación Biológica de Doñana"
+          ],
+          "countries": [
+            "ES"
+          ]
+        },
+        {
+          "id": "A5005454682",
+          "name": "Cuauhtémoc Chávez",
+          "orcid": "https://orcid.org/0000-0003-2201-4748",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5085107122",
+          "name": "José Guadalupe Herrera-Haro",
+          "orcid": "https://orcid.org/0000-0002-6177-8647",
+          "institutions": [
+            "Colegio de Postgraduados"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2179007709",
+      "title": "Genetic diversity and genetic structure of an endemic Mexican Dusky Rattlesnake (Crotalus triseriatus) in a highly modified agricultural landscape: implications for conservation",
+      "year": 2015,
+      "url": "https://doi.org/10.1007/s10709-015-9868-8",
+      "citations": 35,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5027181832",
+          "name": "Germán David Mendoza Martínez",
+          "orcid": "https://orcid.org/0000-0002-8613-6464",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013301570",
+          "name": "Daniel Martínez-Gómez",
+          "orcid": "https://orcid.org/0000-0001-8051-8210",
+          "institutions": [
+            "Universidad Autónoma Metropolitana"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2789494006",
+      "title": "Ambystoma leorae (TAYLOR, 1943). New records, natural history notes and threat status",
+      "year": 2015,
+      "url": "https://openalex.org/W2789494006",
+      "citations": 2,
+      "authors": [
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5076601263",
+          "name": "Hublester Domínguez-Vega",
+          "orcid": "https://orcid.org/0000-0002-2862-0872",
+          "institutions": [],
+          "countries": []
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [],
+          "countries": []
+        }
+      ]
+    },
+    {
+      "id": "W2088965981",
+      "title": "Microhabitat Types Promote the Genetic Structure of a Micro-Endemic and Critically Endangered Mole Salamander (Ambystoma leorae) of Central Mexico",
+      "year": 2014,
+      "url": "https://doi.org/10.1371/journal.pone.0103595",
+      "citations": 29,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5025140403",
+          "name": "Carlos Reyna-Valencia",
+          "orcid": null,
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5053780316",
+          "name": "Martha Mariela Zarco-González",
+          "orcid": "https://orcid.org/0000-0003-4217-8272",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W2075318130",
+      "title": "Genetic diversity and structure of an endemic and critically endangered stream river salamander (Caudata: Ambystoma leorae) in Mexico",
+      "year": 2013,
+      "url": "https://doi.org/10.1007/s10592-013-0520-9",
+      "citations": 39,
+      "authors": [
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077566306",
+          "name": "Octavio Monroy‐Vilchis",
+          "orcid": "https://orcid.org/0000-0003-3159-6014",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5088866191",
+          "name": "Víctor Fajardo",
+          "orcid": "https://orcid.org/0000-0001-9253-0145",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5077540996",
+          "name": "Ulises Aguilera-Reyes",
+          "orcid": "https://orcid.org/0000-0002-2112-1181",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        }
+      ]
+    }
+  ]
+}
