@@ -1,0 +1,23 @@
+{
+  "source": "GitHub",
+  "repository": "armandosunny/EcoNicheS",
+  "updated": "2026-12-27",
+  "name": "EcoNicheS",
+  "description": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using shiny dashboard and R Package . This is Version 1.5.0, and subsequent versions will be uploaded with additional analyses and upgrades.",
+  "language": "R",
+  "stars": 33,
+  "forks": 7,
+  "watchers": 4,
+  "contributors": 2,
+  "commits": 780,
+  "default_branch": "main",
+  "latest_release": "EcoNicheS",
+  "release_date": "2024-07-20T03:25:47Z",
+  "release_url": "https://github.com/armandosunny/EcoNicheS/releases/tag/EcoNicheS",
+  "latest_tag": "EcoNicheS",
+  "last_commit": "2026-06-20T07:35:46Z",
+  "last_push": "2026-06-20T07:35:46Z",
+  "repository_url": "https://github.com/armandosunny/EcoNicheS",
+  "homepage": "",
+  "license": null
+}
