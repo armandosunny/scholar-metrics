@@ -1,14 +1,14 @@
 {
   "source": "OpenAlex",
-  "updated": "2026-12-26",
+  "updated": "2026-12-28",
   "principal_investigator": {
     "id": "A5013769149",
     "name": "Armando Sunny",
     "orcid": "https://orcid.org/0000-0003-4685-5322",
     "openalex": "https://openalex.org/A5013769149"
   },
-  "publications_analyzed": 72,
-  "total_coauthors": 169,
+  "publications_analyzed": 73,
+  "total_coauthors": 171,
   "skipped_authorships": 8,
   "publications": [
     {
@@ -137,6 +137,60 @@
           ],
           "countries": [
             "PE"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "W4416304587",
+      "title": "Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare)",
+      "year": 2026,
+      "url": "https://doi.org/10.1016/j.jnc.2026.127527",
+      "citations": 0,
+      "authors": [
+        {
+          "id": "A5078593767",
+          "name": "Eduardo Reyes-Grajales",
+          "orcid": "https://orcid.org/0000-0002-6441-0581",
+          "institutions": [
+            "El Colegio de la Frontera Sur"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5013769149",
+          "name": "Armando Sunny",
+          "orcid": "https://orcid.org/0000-0003-4685-5322",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
+          ]
+        },
+        {
+          "id": "A5069107200",
+          "name": "Thomas S. B. Akre",
+          "orcid": "https://orcid.org/0000-0002-5854-0603",
+          "institutions": [
+            "National Zoological Park",
+            "Smithsonian Conservation Biology Institute"
+          ],
+          "countries": [
+            "US"
+          ]
+        },
+        {
+          "id": "A5084841027",
+          "name": "René Bolom‐Huet",
+          "orcid": "https://orcid.org/0000-0003-3371-896X",
+          "institutions": [
+            "Universidad Autónoma del Estado de México"
+          ],
+          "countries": [
+            "MX"
           ]
         }
       ]
@@ -4352,7 +4406,7 @@
       "title": "Potential Distribution and Connectivity for Two Plethodontid Salamanders: Conservation Areas and Landscape Corridors for Two Endemic Species of México and Guatemala",
       "year": 2022,
       "url": "https://doi.org/10.1007/s00267-022-01700-0",
-      "citations": 12,
+      "citations": 13,
       "authors": [
         {
           "id": "A5084841027",
