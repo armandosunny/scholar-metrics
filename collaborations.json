@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
   "author_id": "A5013769149",
-  "updated": "2026-12-26",
-  "publications_analyzed": 72,
-  "institutions_count": 55,
+  "updated": "2026-12-28",
+  "publications_analyzed": 73,
+  "institutions_count": 57,
   "countries_count": 9,
   "international_countries_count": 8,
   "institutions_without_location": 0,
@@ -445,6 +445,44 @@
       ]
     },
     {
+      "id": "I4210165284",
+      "name": "El Colegio de la Frontera Sur",
+      "city": "Campeche",
+      "country": "Mexico",
+      "country_code": "MX",
+      "latitude": 19.84073,
+      "longitude": -90.51676,
+      "website": "http://www.ecosur.mx/",
+      "publications_count": 5,
+      "publications": [
+        {
+          "title": "Climate-driven erosion of richness and evolutionary diversity and conservation shortfall in a salamander hotspot",
+          "year": 2026,
+          "url": "https://doi.org/10.1007/s10531-026-03346-4"
+        },
+        {
+          "title": "Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare)",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127527"
+        },
+        {
+          "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
+          "year": 2025,
+          "url": "https://doi.org/10.7717/peerj.19136"
+        },
+        {
+          "title": "New montane records for the Vulnerable Long-nosed Bromeliad Salamander, Dendrotriton megarhinus (Rabb, 1960) (Caudata, Plethodontidae), from Cerro La Bola, Chiapas, México",
+          "year": 2024,
+          "url": "https://doi.org/10.15560/20.3.771"
+        },
+        {
+          "title": "Potential Distribution and Connectivity for Two Plethodontid Salamanders: Conservation Areas and Landscape Corridors for Two Endemic Species of México and Guatemala",
+          "year": 2022,
+          "url": "https://doi.org/10.1007/s00267-022-01700-0"
+        }
+      ]
+    },
+    {
       "id": "I4405255209",
       "name": "Instituto de Geografía",
       "city": "Mexico City",
@@ -479,39 +517,6 @@
           "title": "Determination of priority areas for amphibian conservation in Guerrero (Mexico), through systematic conservation planning tools",
           "year": 2022,
           "url": "https://doi.org/10.1016/j.jnc.2022.126235"
-        }
-      ]
-    },
-    {
-      "id": "I4210165284",
-      "name": "El Colegio de la Frontera Sur",
-      "city": "Campeche",
-      "country": "Mexico",
-      "country_code": "MX",
-      "latitude": 19.84073,
-      "longitude": -90.51676,
-      "website": "http://www.ecosur.mx/",
-      "publications_count": 4,
-      "publications": [
-        {
-          "title": "Climate-driven erosion of richness and evolutionary diversity and conservation shortfall in a salamander hotspot",
-          "year": 2026,
-          "url": "https://doi.org/10.1007/s10531-026-03346-4"
-        },
-        {
-          "title": "EcoNicheS: enhancing ecological niche modeling, niche overlap and connectivity analysis using the shiny dashboard and R package",
-          "year": 2025,
-          "url": "https://doi.org/10.7717/peerj.19136"
-        },
-        {
-          "title": "New montane records for the Vulnerable Long-nosed Bromeliad Salamander, Dendrotriton megarhinus (Rabb, 1960) (Caudata, Plethodontidae), from Cerro La Bola, Chiapas, México",
-          "year": 2024,
-          "url": "https://doi.org/10.15560/20.3.771"
-        },
-        {
-          "title": "Potential Distribution and Connectivity for Two Plethodontid Salamanders: Conservation Areas and Landscape Corridors for Two Endemic Species of México and Guatemala",
-          "year": 2022,
-          "url": "https://doi.org/10.1007/s00267-022-01700-0"
         }
       ]
     },
@@ -1429,6 +1434,42 @@
           "title": "Predation of Ambystoma altamirani (Caudata, Ambystomatidae) by Thamnophis scaliger (Squamata, Colubridae) and Crotalus triseriatus (Squamata, Viperidae) in Nevado de Toluca Volcano, Central Mexico",
           "year": 2025,
           "url": "https://doi.org/10.3897/neotropical.20.e145580"
+        }
+      ]
+    },
+    {
+      "id": "I2800056074",
+      "name": "Smithsonian Conservation Biology Institute",
+      "city": "Front Royal",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 38.91817092895508,
+      "longitude": -78.19444274902344,
+      "website": "https://nationalzoo.si.edu/scbi/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare)",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127527"
+        }
+      ]
+    },
+    {
+      "id": "I4210113136",
+      "name": "National Zoological Park",
+      "city": "Washington",
+      "country": "United States",
+      "country_code": "US",
+      "latitude": 38.895111083984375,
+      "longitude": -77.03636932373047,
+      "website": "https://nationalzoo.si.edu/",
+      "publications_count": 1,
+      "publications": [
+        {
+          "title": "Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare)",
+          "year": 2026,
+          "url": "https://doi.org/10.1016/j.jnc.2026.127527"
         }
       ]
     },
