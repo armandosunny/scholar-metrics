@@ -1,9 +1,9 @@
 {
   "source": "OpenAlex",
   "author_id": "A5013769149",
-  "updated": "2026-12-26",
-  "publications_analyzed": 72,
-  "classified_publications": 72,
+  "updated": "2026-12-29",
+  "publications_analyzed": 73,
+  "classified_publications": 73,
   "total_topics": 57,
   "total_subfields": 28,
   "publications": [
@@ -84,6 +84,87 @@
           "subfield": {
             "id": "https://openalex.org/subfields/1105",
             "name": "Ecology, Evolution, Behavior and Systematics"
+          }
+        }
+      ]
+    },
+    {
+      "id": "https://openalex.org/W4416304587",
+      "title": "Climate suitability and potential connectivity for the Central Chiapas Mud Turtle (Kinosternon abaxillare)",
+      "year": 2026,
+      "doi": "https://doi.org/10.1016/j.jnc.2026.127527",
+      "url": "https://doi.org/10.1016/j.jnc.2026.127527",
+      "journal": "Journal for Nature Conservation",
+      "citations": 0,
+      "is_open_access": true,
+      "oa_url": "https://doi.org/10.2139/ssrn.5763591",
+      "primary_topic": {
+        "id": "https://openalex.org/T11656",
+        "name": "Turtle Biology and Conservation",
+        "score": 0.5234000086784363,
+        "domain": {
+          "id": "https://openalex.org/domains/3",
+          "name": "Physical Sciences"
+        },
+        "field": {
+          "id": "https://openalex.org/fields/23",
+          "name": "Environmental Science"
+        },
+        "subfield": {
+          "id": "https://openalex.org/subfields/2309",
+          "name": "Nature and Landscape Conservation"
+        }
+      },
+      "topics": [
+        {
+          "id": "https://openalex.org/T11656",
+          "name": "Turtle Biology and Conservation",
+          "score": 0.5234000086784363,
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "name": "Physical Sciences"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "name": "Environmental Science"
+          },
+          "subfield": {
+            "id": "https://openalex.org/subfields/2309",
+            "name": "Nature and Landscape Conservation"
+          }
+        },
+        {
+          "id": "https://openalex.org/T10895",
+          "name": "Species Distribution and Climate Change",
+          "score": 0.46799999475479126,
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "name": "Physical Sciences"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "name": "Environmental Science"
+          },
+          "subfield": {
+            "id": "https://openalex.org/subfields/2302",
+            "name": "Ecological Modeling"
+          }
+        },
+        {
+          "id": "https://openalex.org/T12644",
+          "name": "Wildlife-Road Interactions and Conservation",
+          "score": 0.003700000001117587,
+          "domain": {
+            "id": "https://openalex.org/domains/3",
+            "name": "Physical Sciences"
+          },
+          "field": {
+            "id": "https://openalex.org/fields/23",
+            "name": "Environmental Science"
+          },
+          "subfield": {
+            "id": "https://openalex.org/subfields/2303",
+            "name": "Ecology"
           }
         }
       ]
@@ -3983,7 +4064,7 @@
       "doi": "https://doi.org/10.1007/s00267-022-01700-0",
       "url": "https://doi.org/10.1007/s00267-022-01700-0",
       "journal": "Environmental Management",
-      "citations": 12,
+      "citations": 13,
       "is_open_access": true,
       "oa_url": "https://www.researchsquare.com/article/rs-1605028/latest.pdf",
       "primary_topic": {
